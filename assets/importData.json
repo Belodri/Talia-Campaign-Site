@@ -1763,7 +1763,7 @@
         {
           "name": "Rations",
           "description": "<p>Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.</p>",
-          "carried": 7,
+          "carried": 6,
           "stored": 0,
           "typeLabel": "Food",
           "category": "consumable",
@@ -1896,15 +1896,6 @@
           "requiresAttunement": false
         },
         {
-          "name": "Hearthkeeper's Spark",
-          "description": "<p>A lingering fragment of a fire spirit remains attached to this piece of coal, keeping it covered in harmless blue embers that are pleasantly warm to the touch. When surrounded by fire, the coal burns with a magical blue flame and the spirit within it emerges. The spirit remains until the fire goes out or is doused, at which point the spirit hides within its coal until immersed in flames once more. If removed from the fire, the spirit moves with the burning coal and remains for up to 1 minute.</p><p>While the spirit is present, it helps tend to the fire it's placed in. The spirit can maintain a fire that fills up to a 5-foot cube. A fire tended to by the spirit gains the following benefits:</p><ul><li><p>It can't be extinguished by strong winds.</p></li><li><p>It produces no smoke, unless you want it to.</p></li><li><p>It burns for twice the normal duration with the same amount of fuel.</p></li><li><p>Any food being cooked in the fire is kept at an ideal temperature.</p></li></ul><p>In addition, you have advantage on any ability check you make that uses either Cook's Utensils or Glassblower's Tools, Smith's Tools, or Tinker's Tools to heat and craft items in the fire. If you roll a 15 or higher on the d20, the time it takes to use the tools in this way is halved.</p><p><strong>Sentience. </strong>The hearthkeeper's spark is a sentient lawful neutral item with an Intelligence of 1, a Wisdom of 6, and a Charisma of 1. It is immune to fire damage and has hearing and <span>Darkvision</span> out to a range of 60 feet. It can't speak or read, but understands Common Primordial(Ignan).</p><p><strong>Personality. </strong>The hearthkeeper's spark is happiest in the fires of a hearth, but also enjoys maintaining campfires or heating forges. It is strict with the boundaries of its fire, preventing it from spreading uncontrollably, and is resourceful with how it manages any fuel that it's given. It enjoys assisting with tasks, such as cooking and metalworking, and snaps and pops with excited sparks when given something new to heat up.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "equipment",
-          "requiresAttunement": false
-        },
-        {
           "name": "Potion of Psychic Resistance",
           "description": "<p><em>The potion is a plain indescriminate color and smells slightly foul.</em></p><p>When you drink this potion, you gain resistance to Psychic type damage for 1 hour.</p>",
           "carried": 1,
@@ -2031,15 +2022,6 @@
           "requiresAttunement": false
         },
         {
-          "name": "Badger Hide",
-          "description": "<p>While wearing this hairy, black and white armor, you have a burrowing speed of 20 feet, and you have advantage on <span>Wisdom (Perception)</span> checks that rely on smell.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Medium Armor",
-          "category": "equipment",
-          "requiresAttunement": false
-        },
-        {
           "name": "Activated: Borrowed Knowledge - 3rd",
           "description": "<div><p>You draw on knowledge from spirits of the past. Choose one skill in which you lack proficiency. For the spell's duration, you have proficiency in the chosen skill. The spell ends early if you cast it again.</p></div>",
           "carried": 1,
@@ -2058,15 +2040,6 @@
           "requiresAttunement": false
         },
         {
-          "name": "The Bitch Queen’s Wrath",
-          "description": "<p>A jagged circlet of dark coral, silvered barnacles, and sea glass shards that shift like broken waves.</p><p>This headpiece is said to be formed from the first storm that ever answered the call of the sea. It is often attributed to the influence of Umberlee, though some whisper it is not a gift from her, but a fragment of her temper given shape. Those who wear it report hearing distant waves even on dry land and feeling the tide rise in their thoughts when anger takes hold.</p><p>While wearing this item, </p><ul><li><p>you always are able to travel over large bodies of water without getting lost.</p></li><li><p>You are able to cancel the effects of any Control Water spell that you are inside of the area.</p></li><li><p>When you take damage, waves form in water near you up to 500ft away. Any who are swimming or engulfed by water, takes bludgeoning and cold damage equal to the damage you recieved.</p></li></ul>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "equipment",
-          "requiresAttunement": true
-        },
-        {
           "name": "Big bag of Gold",
           "description": "<p><span>A shiny treasure of gold and coins!</span></p>",
           "carried": 1,
@@ -2082,15 +2055,6 @@
           "stored": 0,
           "typeLabel": "Improvised",
           "category": "weapon",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Pristine Taldor Dress",
-          "description": "<p>Set of clothes designed specifically to be expensive and show it.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Clothing",
-          "category": "equipment",
           "requiresAttunement": false
         },
         {
@@ -2121,15 +2085,6 @@
           "requiresAttunement": false
         },
         {
-          "name": "Sword",
-          "description": "<p>Definitely not a shovel.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Improvised",
-          "category": "weapon",
-          "requiresAttunement": false
-        },
-        {
           "name": "Dented Iron Flask",
           "description": "<h3>Current Inhabitant: None</h3><h3><em>Wondrous item</em></h3><p>This iron bottle has a brass stopper. You can use an action to speak the flask's command word, targeting a creature that you can see within 60 feet of you. If the target is native to a plane of existence other than the one you're on, the target must succeed on a DC 17 Wisdom saving throw or be trapped in the flask. If the target has been trapped by the flask before, it has advantage on the saving throw. Once trapped, a creature remains in the flask until released. The flask can hold only one creature at a time. A creature trapped in the flask doesn't need to breathe, eat, or drink and doesn't age.</p><p>You can use an action to remove the flask's stopper and release the creature the flask contains. The creature acts in accordance with its normal disposition and alignment.</p><p>An Identify spell reveals that a creature is inside the flask, but the only way to determine the type of creature is to open the flask.</p>",
           "carried": 1,
@@ -2154,6 +2109,24 @@
           "stored": 0,
           "typeLabel": "Trinket",
           "category": "consumable",
+          "requiresAttunement": false
+        },
+        {
+          "name": "Astral Hoardling",
+          "description": "<p>This docile astral ooze appears as a roughly spherical, purple gelatinous blob, approximately 1 foot in diameter. It enjoys small enclosed spaces that are warm, dark, and dry, and will happily occupy pockets, pouches, and backpacks. The interior of its body is an extradimensional space that can hold up to 50 objects. The hoardling weighs 15 pounds, regardless of its contents.</p><p>As an action, you can let the hoardling engulf an object you're holding, provided the object's volume does not exceed 125 cubic feet. Unless the object is edible and sweet, you can retrieve it again as an action.</p><p><em><strong>Give! Now!.</strong></em> When retrieving an item, the hoardling can float the item to its surface, allowing you to retrieve it following the normal rules for interacting with objects instead of always requiring an action. You can use this ability up to 7 times and regain all expended uses when you finish a long rest.</p><p><em><strong>Mitosis.</strong></em> You can create an identical hoardling by performing a special ritual on a total of 7 days over the course of one month. Each ritual requires playing with the hoardling for 8 uninterrupted hours and feeding it 3000gp worth of of sweets, which it consumes with visible delight. At the end of the 7th ritual, you must also expend spell slots with a combined level of exactly 42 complete the ritual.<br>Upon completion, the hoardling splits in two, creating an identical copy of itself and both hoardlings become bound to you. All hoardlings bound to you through this ritual share the same extradimensional space.</p><p><em><strong>Death.</strong></em> If a hoardling bound to you spends 24 continuous hours on a different plane of existence than you, it withers and dies. A hoardling also dies if it takes damage or enters an extradimensional space. When a hoardling dies and no others share the same extradimensional space, its contents are scattered in the Astral Plane.</p>",
+          "carried": 1,
+          "stored": 0,
+          "typeLabel": "Trinket",
+          "category": "equipment",
+          "requiresAttunement": false
+        },
+        {
+          "name": "Pristine Taldor Dress",
+          "description": "<p>Set of clothes designed specifically to be expensive and show it.</p>",
+          "carried": 0,
+          "stored": 1,
+          "typeLabel": "Clothing",
+          "category": "equipment",
           "requiresAttunement": false
         }
       ]
@@ -3851,7 +3824,7 @@
         {
           "name": "Salt Vine",
           "description": "<p>Found on coastal rocks exposed to continuous sea mist. Characterized by fleshy, silver-tinted leaves with curled edges. Clusters of small, star-shaped flowers bloom in shades ranging from light purple to deep violet.</p>",
-          "carried": 11,
+          "carried": 10,
           "stored": 0,
           "typeLabel": "Ingredient (herb)",
           "category": "loot",
@@ -3860,7 +3833,7 @@
         {
           "name": "Plant Muscle Fibres",
           "description": "<p>Harvested from medium-sized or larger plant creatures upon their demise. These fibrous strands possess a resilient texture and a pale green hue, reminiscent of the plant creature's own tissues.</p>",
-          "carried": 56,
+          "carried": 54,
           "stored": 0,
           "typeLabel": "Ingredient (bodyPart)",
           "category": "loot",
@@ -4103,7 +4076,7 @@
         {
           "name": "Potion of Heroism",
           "description": "<p><em>This blue potion bubbles and steams as if boiling.</em></p><p>When you drink this potion you gain 10 temporary hit points. Additionally you are under the effect of the Bless spell for 1 hour (no concentration required).</p>",
-          "carried": 1,
+          "carried": 3,
           "stored": 0,
           "typeLabel": "Potion",
           "category": "consumable",
@@ -4989,7 +4962,7 @@
         {
           "name": "Arrow",
           "description": "<p>Standard ammunition used for bows of all varieties. These mundane arrows are made of smooth wooden shafts with goose feather fletching and hammer metal bodkins.</p>",
-          "carried": 147,
+          "carried": 146,
           "stored": 0,
           "typeLabel": "Arrow (arrow)",
           "category": "consumable",
@@ -6719,7 +6692,7 @@
       "name": "Plex",
       "currency": {
         "pp": 5,
-        "gp": 6175,
+        "gp": 10325,
         "sp": 0,
         "cp": 0
       },
@@ -7873,7 +7846,7 @@
         {
           "name": "Hurting Stone",
           "description": "<p>When this stone hits a creature or object after being dropped or thrown, it deals 2d6 magical bludgeoning damage and loudly shouts “Ow!”.</p>",
-          "carried": 5,
+          "carried": 3,
           "stored": 0,
           "typeLabel": "Unusual Material",
           "category": "consumable",
@@ -8080,7 +8053,7 @@
         {
           "name": "Bed Sheets",
           "description": "<p>Bedshhets from a small in in the mountains. they are worn but not tattered</p>",
-          "carried": 1,
+          "carried": 5,
           "stored": 0,
           "typeLabel": "Junk",
           "category": "loot",
@@ -8170,7 +8143,7 @@
         {
           "name": "Slice of tent",
           "description": "<p>A sliced bit of a tent roughly the sise of a bedsheet</p>",
-          "carried": 2,
+          "carried": 1,
           "stored": 0,
           "typeLabel": "Junk",
           "category": "loot",
@@ -8179,7 +8152,7 @@
         {
           "name": "Troll Musk Concentrate",
           "description": "<p>When this flask hits a creature or object, it bursts open and covers the target in a green liquid, a potent aphrodisiac for trolls.</p><p>Upon coming into contact with a living creature, this fatty substance creates a 10ft sphere of foul odour around that creature which persists for 10 minutes.</p><p>When a creature enters the effect’s area for the first time on a turn or starts its turn there, that creature must make a Constitution saving throw against the contraption’s Save DC or become <span>Poisoned</span> until the start of their next turn.</p><p>When a troll fails a saving throw against this effect, it becomes <span>Charmed</span> instead of poisoned.</p>",
-          "carried": 5,
+          "carried": 3,
           "stored": 0,
           "typeLabel": "Unusual Material",
           "category": "consumable",
@@ -8299,24 +8272,6 @@
           "carried": 9,
           "stored": 0,
           "typeLabel": "Loot",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Door trap #4",
-          "description": "<p>Save DC: 27 | Attack Bonus: 20</p><p><span><strong><span>Mechanism</span></strong></span></p><p>Triggers when someone Unknowingly opens the door</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Container",
-          "category": "container",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Piece of Cloth with soot stains",
-          "description": "",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Junk",
           "category": "loot",
           "requiresAttunement": false
         },
@@ -8528,15 +8483,6 @@
           "requiresAttunement": true
         },
         {
-          "name": "Door trap #3",
-          "description": "<p>Save DC: 15 | Attack Bonus: 8</p><p><span><strong><span>Mechanism</span></strong></span></p><p>Triggers when someone Unknowingly opens the door</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Container",
-          "category": "container",
-          "requiresAttunement": false
-        },
-        {
           "name": "Singing Herbs from ELyzium",
           "description": "<p>Whenever someone sings near the herbs they sing allong.</p><p>If you eat them you get one more voice with perfect harmony. </p><p></p><p></p>",
           "carried": 4,
@@ -8551,7 +8497,7 @@
       "name": "Shalkoc Zornaxc",
       "currency": {
         "pp": 21005,
-        "gp": 103533,
+        "gp": 103113,
         "sp": 15,
         "cp": 0
       },
@@ -8812,7 +8758,7 @@
         },
         {
           "name": "Chef",
-          "description": "<div><p>Time spent mastering the culinary arts has paid off, increasing your Dexterity score by 1, to a maximum of 20, and granting you proficiency with cook's utensils if you didn't already have it.</p></div><p>If you have ingredients and cook's utensils on hand, you can prepare up to 10 meals during one hour of dedicated work or as part of a short or long rest. Each meal requires one food and, optionally, one spice.</p><p>When preparing a meal, you can choose to enhance either its restorative or preventative properties, granting it one of the following benefits:</p><ul><li><p><strong>Restorative</strong>. The creature regains a number of hit points equal to 1d8 * your proficiency bonus.</p></li><li><p><strong>Preventative</strong>. The creature gains a number of temporary hit points equal to 2d4 * your proficiency bonus.</p></li></ul><p>Meals retain these enhanced properties only while fresh, meaning they must be consumed within 30 minutes of preparation. A creature that consumes a fresh meal gains the selected benefit as well as the effect of any spice used to flavor the meal.</p><p>A creature can benefit from only one enhanced meal per rest period.</p><p>Spice List</p>",
+          "description": "<div><p>Time spent mastering the culinary arts has paid off, increasing your Dexterity score by 1, to a maximum of 20, and granting you proficiency with cook's utensils if you didn't already have it.</p></div><p>If you have ingredients and cook's utensils on hand, you can prepare up to 10 meals during one hour of dedicated work or as part of a short or long rest. Each meal requires one food and, optionally, one spice.</p><p>When preparing a meal, you can choose to enhance either its restorative or preventative properties, granting it one of the following benefits:</p><ul><li><p><strong>Restorative</strong>. The creature regains a number of hit points equal to 1d8 * your proficiency bonus.</p></li><li><p><strong>Preventative</strong>. The creature gains a number of temporary hit points equal to 2d4 * your proficiency bonus.</p></li></ul><p>Meals retain these enhanced properties only while fresh, meaning they must be consumed within 30 minutes of preparation. A creature that consumes a fresh meal gains the selected benefit as well as the effect of any spice used to flavor the meal.</p><p>A creature can benefit from only one enhanced meal per rest period.</p><h1>Spice List</h1>",
           "requirements": "Feat"
         },
         {
@@ -9092,7 +9038,7 @@
         {
           "name": "Lavender",
           "description": "",
-          "carried": 13,
+          "carried": 16,
           "stored": 6,
           "typeLabel": "Spice",
           "category": "loot",
@@ -9101,7 +9047,7 @@
         {
           "name": "Eucalyptus",
           "description": "",
-          "carried": 15,
+          "carried": 13,
           "stored": 4,
           "typeLabel": "Spice",
           "category": "loot",
@@ -9110,7 +9056,7 @@
         {
           "name": "Licorice Root",
           "description": "",
-          "carried": 10,
+          "carried": 13,
           "stored": 5,
           "typeLabel": "Spice",
           "category": "loot",
@@ -9299,7 +9245,7 @@
         {
           "name": "Rhubarb",
           "description": "",
-          "carried": 8,
+          "carried": 11,
           "stored": 6,
           "typeLabel": "Spice",
           "category": "loot",
@@ -9371,7 +9317,7 @@
         {
           "name": "Rations",
           "description": "<p>Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.</p>",
-          "carried": 5,
+          "carried": 98,
           "stored": 0,
           "typeLabel": "Food",
           "category": "consumable",
@@ -9468,18 +9414,9 @@
           "requiresAttunement": false
         },
         {
-          "name": "Chili Pepper",
-          "description": "<p>Harvested usually in most warm climates, it is used mainly as a spice in cuisines to add some \"warmth\" to the dish.</p>",
-          "carried": 2,
-          "stored": 5,
-          "typeLabel": "Spice (spice)",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
           "name": "Saffron",
           "description": "",
-          "carried": 1,
+          "carried": 2,
           "stored": 1,
           "typeLabel": "Spice",
           "category": "loot",
@@ -9531,6 +9468,24 @@
           "requiresAttunement": false
         },
         {
+          "name": "Ginger",
+          "description": "<p>Ginger, is widely used as a spice and folk medicine. It is provided as tea for those who have weak stomachs to combat nausea, among other things.</p>",
+          "carried": 1,
+          "stored": 2,
+          "typeLabel": "Spice",
+          "category": "loot",
+          "requiresAttunement": false
+        },
+        {
+          "name": "Ginko Leaves",
+          "description": "",
+          "carried": 1,
+          "stored": 0,
+          "typeLabel": "Spice",
+          "category": "loot",
+          "requiresAttunement": false
+        },
+        {
           "name": "Obsidian Ingot",
           "description": "<p>An obsidian ingot is a small, expertly chiseled bar of pure obsidian. It is said to be incredibly dense and heavy, and can only be crafted by the most skilled blacksmiths. The metal has a deep, dark color that seems to absorb light, but when struck, it glows with a fiery inner light. </p><p></p>",
           "carried": 0,
@@ -9540,11 +9495,11 @@
           "requiresAttunement": false
         },
         {
-          "name": "Ginger",
-          "description": "<p>Ginger, is widely used as a spice and folk medicine. It is provided as tea for those who have weak stomachs to combat nausea, among other things.</p>",
+          "name": "Chili Pepper",
+          "description": "<p>Harvested usually in most warm climates, it is used mainly as a spice in cuisines to add some \"warmth\" to the dish.</p>",
           "carried": 0,
-          "stored": 2,
-          "typeLabel": "Spice",
+          "stored": 5,
+          "typeLabel": "Spice (spice)",
           "category": "loot",
           "requiresAttunement": false
         },
@@ -9577,6 +9532,42 @@
       "cp": 0
     },
     "items": [
+      {
+        "name": "Hearthkeeper's Spark",
+        "description": "<p>A lingering fragment of a fire spirit remains attached to this piece of coal, keeping it covered in harmless blue embers that are pleasantly warm to the touch. When surrounded by fire, the coal burns with a magical blue flame and the spirit within it emerges. The spirit remains until the fire goes out or is doused, at which point the spirit hides within its coal until immersed in flames once more. If removed from the fire, the spirit moves with the burning coal and remains for up to 1 minute.</p><p>While the spirit is present, it helps tend to the fire it's placed in. The spirit can maintain a fire that fills up to a 5-foot cube. A fire tended to by the spirit gains the following benefits:</p><ul><li><p>It can't be extinguished by strong winds.</p></li><li><p>It produces no smoke, unless you want it to.</p></li><li><p>It burns for twice the normal duration with the same amount of fuel.</p></li><li><p>Any food being cooked in the fire is kept at an ideal temperature.</p></li></ul><p>In addition, you have advantage on any ability check you make that uses either Cook's Utensils or Glassblower's Tools, Smith's Tools, or Tinker's Tools to heat and craft items in the fire. If you roll a 15 or higher on the d20, the time it takes to use the tools in this way is halved.</p><p><strong>Sentience. </strong>The hearthkeeper's spark is a sentient lawful neutral item with an Intelligence of 1, a Wisdom of 6, and a Charisma of 1. It is immune to fire damage and has hearing and <span>Darkvision</span> out to a range of 60 feet. It can't speak or read, but understands Common Primordial(Ignan).</p><p><strong>Personality. </strong>The hearthkeeper's spark is happiest in the fires of a hearth, but also enjoys maintaining campfires or heating forges. It is strict with the boundaries of its fire, preventing it from spreading uncontrollably, and is resourceful with how it manages any fuel that it's given. It enjoys assisting with tasks, such as cooking and metalworking, and snaps and pops with excited sparks when given something new to heat up.</p>",
+        "carried": 0,
+        "stored": 1,
+        "typeLabel": "Trinket",
+        "category": "equipment",
+        "requiresAttunement": false
+      },
+      {
+        "name": "Badger Hide",
+        "description": "<p>While wearing this hairy, black and white armor, you have a burrowing speed of 20 feet, and you have advantage on <span>Wisdom (Perception)</span> checks that rely on smell.</p>",
+        "carried": 0,
+        "stored": 1,
+        "typeLabel": "Medium Armor",
+        "category": "equipment",
+        "requiresAttunement": false
+      },
+      {
+        "name": "The Bitch Queen’s Wrath",
+        "description": "<p>A jagged circlet of dark coral, silvered barnacles, and sea glass shards that shift like broken waves.</p><p>This headpiece is said to be formed from the first storm that ever answered the call of the sea. It is often attributed to the influence of Umberlee, though some whisper it is not a gift from her, but a fragment of her temper given shape. Those who wear it report hearing distant waves even on dry land and feeling the tide rise in their thoughts when anger takes hold.</p><p>While wearing this item, </p><ul><li><p>you always are able to travel over large bodies of water without getting lost.</p></li><li><p>You are able to cancel the effects of any Control Water spell that you are inside of the area.</p></li><li><p>When you take damage, waves form in water near you up to 500ft away. Any who are swimming or engulfed by water, takes bludgeoning and cold damage equal to the damage you recieved.</p></li></ul>",
+        "carried": 0,
+        "stored": 1,
+        "typeLabel": "Trinket",
+        "category": "equipment",
+        "requiresAttunement": true
+      },
+      {
+        "name": "Sword",
+        "description": "<p>Definitely not a shovel.</p>",
+        "carried": 0,
+        "stored": 1,
+        "typeLabel": "Improvised",
+        "category": "weapon",
+        "requiresAttunement": false
+      },
       {
         "name": "Aztec Draconic Club",
         "description": "<p>A stout knob of wood forms a simple, but effective, cudgel. These weapons are used to bludgeon foes, bruising flesh and breaking bones.</p>",
@@ -11399,6 +11390,11 @@
           "name": "144 - Friendship, lessons, prayers, and pancakes",
           "index": 109,
           "htmlContent": "<p><strong>Wednesday, 28th of Primus, 1498</strong></p><p><strong>18:15</strong></p><p>Since the early afternoon, Emilio has been in a dress. He never had time to take it off. Our boy went into the Abyss and stared down a Dragon Aspect in a dress, and he rocked it better than any of us ever could.</p><p>Fearghas happily spends 4 hours in a library in Taldor Augusta. Then he senses a disturbance in the Force. Something is wrong. It is too quiet. Kyrin returns from Lucius' mansion, having spoken to <strong>Twiggen</strong> and caught her up on stuff, and she and Fearghas take an airship back to Promise. It does land without any explosions but it gets blown a bit-off course. They land in a place bursting with greenery… and swarming with mosquitoes. On Promise?! They are near <strong>Shalkoc's hoard</strong> and it's crazy overgrown. There is stinky green mist making them cough and feel nauseous. The vines are really thorny. It wasn't anywhere this hostile last time.</p><p>Fearghas assumes these are the <strong>lair effects of a green dragon</strong>. They make their way south towards the cabin… and bump into us on the way, walking down from the mountain. The Dwarf immediately asks what we've been doing. Aviana goes \"Oh shit it's Fearghas!\" and Emilio scowls from above a sumptuous dress (a bit wet from saltwater and dusted with sand). Emilio tells of Aviana's shopping desires, <strong>Jill's modelling contract</strong> which we unknowingly all signed. Fearghas says Jill is just a person and can't force us to do anything. Aviana claims she is doing it voluntarily.</p><p>Fearghas feels a lot of buts coming.</p><p>Emilio tells about Plex getting high, the Goblin grumbles he's had better smoking in the Feywild, and figured there would be stronger stuff in the Abyss. So he took us there, and a hippie too. We were trying to kill one another in the Abyss, so Plex teleported us \"home\". And we ended up on <strong>Ildilas</strong>. Emilio recounts climbing the mountains and peeking into the crater and seeing several dozen blue dragons.</p><p>\"Shalkoc may or may not have been spotted by the blue Dragon Aspect.\" - Emilio</p><p>Fearghas deduces Shalkoc is still on Ildilas. Emilio very awkwardly explains Shalkoc kinda died and his egg is up there and Ivernia protects it. We tell about me <strong>reaching my dad with Sending</strong>, and him being confused about the dragons.</p><p>Fearghas is surprisingly calm about all this.</p><p>We go up to Shalkoc's hoard and <strong>Ivernia</strong> hisses at us the moment we come within sight of the green egg.</p><p>\"Hmmm… do I have anything to distract a dragon? Plex, come here.\" - Fearghas</p><p>\"Edibles.\" - Aviana</p><p>Fearghas tries to tell Ivernia he just wants a look at Shalkoc's egg, and he won't take anything. Ivernia is not having any of it and tries to intimidate him into leaving. Fearghas estimates the egg will hatch in 8-10 days. Aviana is worried Shalkoc will get hungry while he is in an egg and we should bring him food and cooking utensils so he comes out earlier. I try to explain baby birds to her. It does not work great.</p><p>We start to shuffle back to the cabin to make sandwiches, with Aviana as the new self-appointed chef. She wants to be frying eggs. Too soon, Harpy Lady. Too soon.</p><p>Plex talks about the Demon Lord in the sky (<strong>Gyronna</strong>). Fearghas frowns, I ask Plex if he is feeling okay, it was just the moon. Kyrin is very grumpy and asks how us chucklefucks let Shalkoc die. Emilio explains he did this to himself, he was invisible.</p><p>Kyrin proceeds to tell us about talking to Twiggen and we have a lil' <strong>flashback</strong>!</p><p>Kyrin admits to sneaking in, and Twiggen says it was not necessary, Lucius is very hospitable. Kyrin grumbles he is a creep and will blackmail her boyfriend. She offers to steal Twiggen away, to Promise where she'll be safe. She reveals Lucius is a vampire and he killed their friend's sister. Twiggen's face goes white and asks Kyrin to check her neck for bite marks, but there is nothing. Kyrin tells her about the decantering room in the castle in <strong>Krasnograd</strong>, sparing no detail. She also explains old vampires can walk in the sun… and she has pissed one off.</p><p>\"Of course you have,\" Twiggen manages.</p><p>Kyrin reveals she found a barrel in Lucius' keep with <strong>Twiggen's birth date</strong>. She tells about the letter and the blackmail in invisible ink. Kyrin admits with great reluctance she knows Avitus really cares about Twiggen. \"You threatened him, didn't you?\" Twiggen asks. \"Of course I did!\" Kyrin responds. Twiggen would have loved to see it, she says Avitus is adorable when flustered. That's the kind of thing Aviana reads about, huh.</p><p>Twiggen gently tells off Kyrin for putting herself in such danger. She brushes off the concern and says her friend saves her (me). Twiggen grumbles affectionately that Kyrin never grew up. Kyrin  agrees, and kids never trust adults anyway. Twiggen asks for what reason Kyrin would grow up, but she doesn't know.</p><p>Twiggen says Lucius mostly left her alone, and only checked on her once or twice. Besides, if Lucius tried to hurt Twiggen, Avitus would tear him to shreds. Kyrin gives Twiggen a spellgem of Sending, which she once traded to Plex for an <strong>Oathgold Coin</strong>. Kyrin also admits she told Avitus about Lucius being a vampire, but he's an adult (he's way too old for you by the way that's gross, I know we all have daddy issues but still) and he didn't believe it. Kyrin instructs Twiggen to use the gem in case anything goes sideways, and she will find her.</p><p>\"But if you want to leave now, we can leave now, I have a getaway whale. He's a Dwarf.\" - Kyrin</p><p>Twiggen is confused, so Kyrin explains about <strong>Whaleghas</strong>. Kyrin advises Twiggen to be careful, and to reach out if she chooses to. Twiggen believes her, but doesn't feel like she is in danger. Kyrin says again it is her choice, and advises her to keep her eyes open. Twiggen teases Kyrin about making friends with adults, so she shapeshifts into a slightly taller form.</p><p>Twiggen maintains Lucius won't hurt her, because then he'd have a problem with the Legion. Kyrin says Lucius is friends with the <strong>Emperor</strong>… among others. And he is supplying other vampires. Knowing everyone's secret makes you the most powerful person in the room, she argues. The conversation moves to what Twiggen found in the sewers; her troop was ambushed and a fight broke out. It's weird… she doesn't remember much. She was fighting but doesn't remember being hit, doesn't have any injuries… she blacked out and woke up here.</p><p>Kyrin talks about the sleep drug used to move the orphans, but she isn't sure that's it. She tells about the old orphanage and the people now operating there. <strong>Miss Andra</strong> is making the drug, but she doesn't know to what end. Twiggen says reluctantly, she heard Lucius' servants talking about a ball he will be hosting in a couple weeks (<strong>20th of Tertius</strong>). There will be a lot of people there and if she can find evidence of Lucius' true nature… that will be a good time to reveal it.</p><p>Scouts were sent into the sewers to investigate people being abducted. Even rich children are being taken from <strong>Carinae</strong> and their families are pressed for money. Kyrin brings up the <strong>Quadiran ambassadors</strong> that were supposedly poisoned. Twiggen thought they had just left, but it doesn't matter anymore now, war has been declared. Kyrin mumbles we were involved in the <strong>Quadiran attack</strong> the other day. It was kind of like… a diversion… with lots of fireworks.</p><p>\"I know a Goblin or two… and a dragon.\" - Kyrin</p><p>Twiggen is very confused and asks if Kyrin has a fever. Kyrin says she doesn't, and her friends are real. Then she talks about toe-stubbing rocks in Hell who aggressively roll. And a Void boy who's like a quarter-Drow (he is not). Twiggen has heard of Aviana, she wants an autograph so bad. Kyrin says Shalkoc is green, but sometimes he's black, because when you go black you never go back. Twiggen mumbles she got that saying wrong for a long time. But… Aviana?! Don't tell Avitus but… Twiggen is jealous.</p><p>Kyrin tells about the goblin village on Promise, and their work on the airship. Twiggen asks her to stay until Avitus comes to see her. They hug and spend the afternoon together until Avitus appears and Kyrin makes her exit. Twiggen offers to talk Avitus into letting Kyrin stay at his house but she is not keen. Twiggen wants to meet me because I'm less crazy than the rest (or something).</p><p>\"If Aviana can't come in, we don't need a door anyway.\" - Twiggen</p><p>Aaaand flashback end and Kyrin is losing her shit at us for letting Shalkoc die. We try to explain. Emilio is a bit less convincing in that dress. Or a lot more, depending what you're into, really.</p><p>We talk about the anchorchain portal feeling heavier, and being a one-way portal. That's only ever happened in Heaven and Hell. Fearghas grumbles barriers against teleportation can go either way.</p><p>We take one week of <strong>downtime</strong> while Shalkoc is cooking.</p><p><strong>Ivernia</strong> (played by Snar) goes hunting but won't go too far from the hoard. Which is kind of counterproductive. We soon realise Shalkoc may be dead but his dice curse is alive and well as Ivernia fails all three checks. She catches a rat, a squirrel… and a branch. She swears the branch was moving.</p><p>Kyrin is looking for a magic item to give herself proficiency in Investigation. She finds someone selling a magic rock and with her silver tongue (i.e. a nat 20 on Persuasion) she gets a price of 9000 gold. Which she casually slaps down, surprising everyone. She obtains an <strong>Ioun Stone, Detective Knowledge</strong>.</p><p>Aviana drags Emilio onto an airship to go to Jill's photoshoot. <s>So naturally, we discuss</s> <s>Cloud in a dress</s>. She practices with Captain Boomtrix to learn to fly an airship; he is very impressed with her skill. She's a natural! For getting the airship off the ground, that is. Landing will be the next lesson.</p><p>Emilio is <strong>carousing</strong> with the middle class in Taldor Augusta. <s>Give me all the rumours, feed me the lore, I am hungry</s>. He gets a bit of help from Borrowed Luck and makes 1 allied contact. At the photoshoot, Emilio is rocking the dresses better than any of the female models. He earns a favour with Jill?!</p><p>I bother Fearghas until he agrees to begin teaching me the <strong>Sending</strong> spell (week 1/6). He grumbles I'm using magic wrong, and while I'm practicing on my own (and mainly not getting it) he also transcribes scrolls into his spellbook. Fearghas has me rehearse the words and the gestures over and over. BUT IT'S BORING and I can just ignore these if I really want to! Sorry Fearghas. I am not a very good student. About the cost of these lessons… he'll get back to me on that. <s>Uncurse Plex</s>. For now, teaching a sorcerer is enough of a treat. And Plex rolls a 31 on Stealth anyway, I haven't seen him all week.</p><p>Plex is breaking the DM with oddly specific questions, as you do. He rolls 7d20 without warning, mumbles \"ignore me\" and Emilio freaks out. Understandable, have a great day. Plex wants to go to Nirvana to see <strong>Telvia Brightfeather</strong> and make good on his promise to show her the Feywild. He earns a favour with her; she is inspired and wants to write a requiem for the Feywild losing colour.</p><p>The first time Plex casts <strong>Planetrotting</strong> to Nirvana, he gets lost and ends up in <strong>Elysium</strong>. The moment he lands, he realises his mistake; if there ever was a place for hippies, this is it. He sings to herbs to harvest them, poorly. Elysium is a place of untouched wilderness, vibrant and overwhelming. The trees are giant and beautiful. Then on the second Planetrotting with Telvia, Plex gets lost again and they both end up in the <strong>Shadowfell</strong>. But it's flooded with colour, the bones are dancing and laughing?! Plex says they ended up in the wrong party, this is not the place. He explains about the Feywild losing colour and the Shadowfell being invaded by colour. Then they get lost again and end up in the Material Plane.</p><p>Fearghas and me are studying outside on a sunny day, we set up a chalkboard and a desk and a chair. I'm sitting on a big cushion because we didn't find Halfling-sized furniture and didn't want to spend an hour looking. I'm really trying to pay attention… then Plex and an Avoral appear behind Fearghas. Go focus with that in the background. Fearghas is about to throw the chalk at me like a missile. Telvia just loves sightseeing tours! Fearghas is grinding his teeth in barely controlled rage… and then launches into the explanation on the basics on spellcasting all over again. I really want to take a break and go make some tea… but Fearghas will be angry, it's been five and a half minutes since last break. Focus, I'm learning this to speak to someone I care about… oh that is a pretty butterfly. <s>Fearghas makes me nervous</s>.</p><p>Plex and Telvia finally arrive in the Feywild… in <strong>The Grey</strong>. She is very sad and Plex grumbles it's dreadfully boring. Plex grumbles about Muravelara and Hags and also vampires. Telvia says she will pray for their souls. Plex says we are working on a solution and asks for help. Telvia once again suggests having a talk with the Hags so they will see their actions are upsetting, and they will stop. Believe in the good in people, she says. There can be good in them. Plex asks for someone to put more good into the Hags. In these terms.</p><p>As he is trying to drive Telvia back to Nirvana, Plex gets lost and they end up in <strong>Heaven</strong>. There's many signs of battle and Hellfire outside the gates of Heaven's Shore. Plex tells her about the war and says it's a lot more fun when everyone gets along. Telvia agrees, but Plex says not everyone can get along with everyone. Telvia says of course, if we all talked to one another we would all get along. None of us can believe Plex is the reasonable one in this conversation.</p><p>They finally return to Nirvana where Plex spends some time in <strong>Blossomheart</strong>. Then he returns to Promise, miraculously, without getting lost. But he is still off-target and feels inspired from teleporting himself into danger as he misses the island and plummets. Plex takes up his Starlight Shard Amulet and accidentally breaks Foundry. Technical difficulties, please stand by. It's fixed in minutes <s>while the DM marks a Stress</s> and Plex casts <strong>Freedom of the Winds</strong> to fly back up. He dodges Kali's spiderwebs and lands on Promise safely. He is glowing because of his <strong>Shadow Lantern of Safe Return</strong>. Make it make sense.</p><p>Plex' dreams manifest as illusions every night, confusing a lot of people in Nirvana. But no one is angry, and they offer to remove his curse. Specifically the one spawning dead bodies in his bed. He argues the curse is actually helping him, as Emilio pays him for the corpses so he can feed them to Aradeia.</p><p>Every night, I walk up the path leading to Shalkoc's hoard, and stop before the wall of brambles. I sit bundled up in my cloak and think about Shalkoc, and pray to many gods to be kind to him.</p><p>On the 3rd night I dream of a forest shrouded in snow and mist, all colours muted to greys. I'm standing at the edge of a circle of trampled snow, and the cold is pressing on me but I don't feel it. I'm gasping for breath, holding a sword so heavy it drags my arm down. I block a blow to my head, barely. I'm fighting someone else with a sword, taller than me but not so tall as a human. My heart is racing and there is a spell on my lips, half-formed and waiting to be spoken. In the distance outside the circle, a taller form stands quiet as a shadow. Watching. The only spot of colour in this dreary landscape, barely glimpsed in the heat of the duel, are red-brown eyes glittering in the gloom.</p><p>After the 6th night, I have a dream in which I see a man with a cloak and a staff, standing on an impossibly high cliff. I approach him and look over the cliff. The world below is just chaos… wild magic surges everywhere. His back is to me and he looks down. He drops the staff, falls to his knees, and starts weeping. When he covers his face with his hands, I realise he has no face but instead wears a mask, half black and half white. Then I wake up.</p><p>A dream of <strong>Nethys</strong>. At first my head spins with the remains of sleep. Questions swirl. All the times we read about the Redwind Sands, and a temple to Nethys in the desert. I feel… called. There's a restless ache in my chest and it's been there for months, the dream only brought it to light. My fingers tingle with magic, pleading to be released. It's always like this. The image of a god on his knees flashes before my eyes. Feeling ill, I close my eyes and calm myself, for a time. Chaos will return soon enough, it always does in this house. Just for another minute, I let the fragile quiet wash over me in tones of black and white.</p><hr><p><strong>Thursday, 6th of Secundus, 1498</strong></p><p><strong>8:00</strong></p><p><strong>Long rest</strong></p><p>Aviana barges into my room talking about a goat. I sleepily request she makes pancakes, and I go downstairs to get started on the tea. This summons Emilio who wants to help with the pancakes. In the kitchen we see a small snout… sniffling. It's a <strong>tiny green dragon</strong>! Aviana wants to grab him to put him on her head like a rat chef but she'll probably kill him. He climbs on my shoulder and I feed him the pancakes that didn't flip right. I then proceed to mess up my pancake flipping so I have an excuse to give him more pancakes. And I hand him bits of topping in between pancakes. Slice of apple, blueberry jam, piece of chocolate.</p><p>Aviana is surprisingly good at cooking and shoos Plex out of the kitchen. We realise Shalkoc can't speak yet but he can project images and emotions into our minds. Ivernia triggers <strong>Plex' door trap #3</strong>, it's made of a Hurting Stone, Troll Musk Concentrate, and a slice of tent.</p><p>Fearghas is right next to the door, of course. Both Ivernia and Fearghas pass the save and aren't poisoned… but Plex fails it and the area reeks of horny troll. Ivernia takes the Hurting Stone to the face and gives it an offended glare. She sniffs, scrunches up her nose, and makes a beeline for the pancakes. Fearghas cleans the stuff from Ivernia with <strong>Prestidigitation</strong>. I yell at Plex to not put stinky stuff in the kitchen!</p><p>Emilio is looking green from the troll musk but defiantly bites into his pancake. And gives half to Ivernia because he's not a monster. We talk about Aviana's <strong>Amulet of Appearance</strong> and maybe she could just talk to <strong>Nephi</strong> about it. Aviana asks Fearghas about it but he doesn't know Identify. So you know, what the hell, she attunes to it.</p><p>We learn that with this amulet, when Aviana would be frightened or poisoned, the condition instead <strong>transfers</strong> to a random person she has met before.</p><p><s>Fearghas bounces off and takes the music with him</s>.</p><p>Aviana struggles with the definition of \"people\" again. The plan is to go to the Plane of Air and beat up elementals to put them in a flask and work them to death to keep Promise aloft. I suggest going to <strong>Mechanus</strong> to seek inspiration for a clockwork propulsion mechanism instead, so we don't have to resort to SLAVERY.</p><p>Aviana requests 2 small dragon harnesses. Plex obliges, and so she puts a leash on Tinylkoc. She wants to take him on a walk to work off the honey and pancakes he's been devouring.</p><p>We finish off the pancakes and settle down, relaxing. I ask Shalkoc what happened to him after we left Ildilas. He projects emotions and images into my mind; Ishtar, angry and speaking. I see my father under Ishtar's wing. Protection? Shalkoc tries to convey Ishtar's words but he is very small. <em>Tell that not allow endanger my children mortals under my wing</em>. Ishtar is protecting the mortals on the island? And won't allow anyone to endanger her children? Shalkoc nods. I wonder if my family is safe, but I want to be sure. I give Shalkoc the scritches under the chin, seems like he's enjoying it.</p><p>It's weird when he's so small. Shalkoc isn't usually cute. I mean, he's funny and a little intimidating, being very tall and very green. And he says really concerning things sometimes. Most of the time. He looks so vulnerable now. I'm sure he could still bite or sneeze poison. He doesn't look weak exactly, he's a healthy tiny dragon. But he looks innocent, and I've never seen this on him.</p>"
+        },
+        {
+          "name": "145 - One hungry blob and giant bot, we strive to reach new heights of plot",
+          "index": 110,
+          "htmlContent": "<p><strong>Thursday, 6th of Secundus, 1498</strong></p><p><strong>10:00</strong></p><p><em>Domi is away so Snar has Shalkoc control Aviana Ratatouille-style</em>.</p><p>Shalkoc rolls to know how many days it will take for him to grow to Small size. Natural 1. My man.</p><p>The two small dragons, green and white, eat us out of house and home. Shalkoc has eaten at least three times his bodyweight like a hawk in a neighbourhood full of chickens. Diagnosis: FAT. We talk about how the island has been falling, and I suggest going to <strong>Mechanus</strong> for inspiration. Plex leaves to search for a signal with his fork. Fearghas points out we will need to make an appointment to be let into Axis. He casts Sending to <strong>Kess</strong> asking for help and receives a very short reply which makes him very mad. Then a minute later he receives another message apologising and promising to get back to him.</p><p>Fearghas grumbles he hates Mechanus. Plex suggests going to the <strong>Slann</strong> for help, they make things fly. I'd rather not. Fearghas says as a last resort maybe.</p><p>\"I don't know why so many people in existence feel the need to be so asinine.\" - Fearghas</p><p>Fearghas receives another message from Kess about half an hour later; she made an appointment with Master Kazzim and we are to go to <strong>Gate C3H8 at 18:00</strong> exactly. Fearghas does not want to risk Plex using <strong>Planetrotting</strong> and getting lost, so he grumbles he will cast <strong>Plane Shift</strong> himself. Fearghas advises buying more food for the dragons. Plex says he hid emergency food in the library. I tell him off, and Fearghas snaps at him to remove the food. Plex says he can't, he doesn't know how to get to the tower. We understand he means the tower in Jotunheim. <s>Goblins operate on squirrel logic</s>.</p><p>Fearghas crashes out and chases Plex for a good five minutes as he <strong>Fey Steps</strong> away, shouting at him. Emilio says Fearghas' anger medicine is in the second cupboard to the left, it is ale and honey cookies.</p><p>The DM grumbles to Snar for not paying for Ivernia's food. He calls it \"life subscription\" and tries to talk his way out of his bills. It does not work great, but nice try.</p><p>Kyrin teases Shalkoc about \"riding people\" and that's how he died in the first place. We lose our shit. DM says the ego of a dragon does not care about size. Kyrin retorts size always matters. Shalkoc pilots Aviana to the markets to buy all the food that is for sale. Fearghas is grumblingly brewing potions.</p><p>Turns out Shalkoc knows Ratatouille BY HEART and is super proficient in Harpy handling. He also goes to the market to buy ALL the spices. Plex is checking his piggy bank. I patiently explain to Shalkoc we are going to Mechanus to try to avoid resorting to slavery. When he nods in understanding, I give him a cookie. While steering Aviana, Shalkoc cooks huge T-bone steaks for Aviana and Emilio, generously spiced with chili pepper. I get a lovely 5-colour salad with eucalyptus and absolutely no meat. Shalkoc makes a huge steak of smoked fish for himself, ignoring a couple burnt feathers on Aviana while she was preparing it. Fearghas gets a generous mince pie with liquorice root. Plex receives a eucalyptus lava pie with fruit and… ear?! Kyrin gets a hearty soup with ginko leaves.</p><p>Lil' flashback to the downtime week when Emilio returned to the cabin while in a dress… and was spotted by <strong>Aradeia</strong>. She recognises him, but Araphia does not… so Aradeia goes up to him. \"Very brave choice,\" she comments. Emilio grumbles it's a long story. She replies she's got all the time in the world. Emilio begins to explain he was dragged into a contract he couldn't read. \"I couldn't read your proposal either,\" the Siren replies. \"WHAT\" Emilio says and stammers. Aradeia tells about the necklace Emilio gave her, and asks why he is so confused. Emilio explains that does not necessarily constitute a proposal.</p><p>\"So you're telling me… all of this… meant nothing to you?\" She cries. He is backpedaling with enough force to propel the island, humans are slow in courting, you must understand. Aradeia says he is not slow, or she would have eaten him. Not a great idea, the warlock argues, pointing at his arms. She shrugs, we all have weird bits and pieces here and there. He blinks and explains <strong>Void</strong> corruption is a thing. She does not see the issue, besides she hasn't tried nibbling on him. But his intention to propose was so strong, it came through with a present, that's so sweet!</p><p>But back to the matter at hand: why is he in a dress? Emilio explains, he was the only human present at the photoshoot so he was stuffed into a dress. Aradeia comments he doesn't look coerced, and if it wasn't him… she'd be jealous. \"Quick, hide!\" She says as a 30-second hourglass pops up. Emilio fucks off to the Astral Plane with the <strong>Robe of Stars</strong>. He finds himself floating in nothing; it is peaceful and quiet. But there is a creature next to him. He sits cross-legged, though there is no gravity here, and asks:</p><p>\"What are you?\"</p><p>It's a bit bigger than the palm of a hand and seems to like Emilio. He holds out his hand and the creature floats over, touches his hand, and starts to engulf it. Doesn't hurt but Emilio can't see half his hand anymore… even though the creature is translucent. He pulls out his hand and it's unscathed, and takes out some meat to feed the creature. It chomps down on it… but doesn't look like its favourite food. It goes for Emilio's backpack and squelches into it. Two big eyes stare from inside the backpack, and <strong>none of the items stored inside are visible</strong>.</p><p>Emilio reaches into his bag and the moment he thinks of the waterskin, it <strong>appears</strong> inside the little slime. That is when he decides the little guy is coming with him. But then a wild magic surge triggers and Emilio's dress teleports 60 feet away, without him. That's one way of taking it off, huh. Naked Void boy uses <strong>Eldritch Blast</strong> like a fishing rod to get his stuff back in zero gravity. He grabs his things and puts the dress back on, with the Robe of Stars draped across his shoulders.</p><p>Emilio decides it's time to return, and goes back to the <strong>Material Plane</strong>. He appears exactly between the two Sirens who are in the middle of arguing with each other on the shore of the lake. Aradeia's eyes widen in an \"oh no\" manner. Araphia grabs Emilio's hand and he wriggles away. She questions Emilio, not realising who he is. Void boy is sweating bullets and he is wildly looking about for Plex who is running by with bedsheets. Emilio freezes, brain throwing errors, and he turns around to say no, he is not visiting Emilio, he is in fact Emilio.</p><p>Araphia is a fish out of water, stutters \"Fuck off\" and dives. Aradeia grabs Emilio before he can make a run for it and says \"Just because she tells you to run, you don't have to do that, it's better if you don't. But you're going to have some explaining to do.\" Emilio stammers he wants out of this dress and back into his pants. Aradeia asks if he is <strong>keeping</strong> the dress afterwards…? Emilio stares and explains the dress isn't his, he can't keep it. The Siren asks if he can buy her this dress. He can buy her A dress, but this one is borrowed. \"Borrowed for how long? From whom? I'll go and have a chat with them. What's the owner's name? If I call his name loud enough we can have a talk.\"</p><p>Emilio hesitates for about 0.5 second before saying the owner's name. <s>Not my circus not my monkeys</s>. He trusts Aradeia to be persuasive. \"Oh, I love a man who believes in me,\" she sighs. He struggles out of the lake muttering he needs to change and dashes to the cabin. I was checking on Kyrin who seems to be feeling nauseous again, and just then Emilio crashes in. I ask if he was at the lake. He says yes and I theorise Kyrin has a Siren-sense awakening. Next to Emilio, another door opens to admit Plex, carrying the <strong>Instant Door</strong>.</p><p>Emilio is in his room with speed just inferior to teleportation. Plex asks if he stole the dress. The warlock says no, Aviana paid for it, he lied to the Siren. (DM prompts him for Deception, nat 20.) Fearghas crashes out at Plex for making more doors and demonstrates how to open an unlocked door. Plex grumbles and re-walls the door. Emilio returns wearing pants. We learn the dress was not to the Sirens' taste and Shalkoc communicates \"What did you do wrong again?\"</p><p>The warlock is offended.</p><p>Emilio shows off the little purple slime. It makes his backpack lighter! I have no clue what it is, and neither does Emilio, he just likes it. Fearghas patiently <s>reads the item text</s> explains to us that it's an <strong>Astral Hoardling</strong>.</p><p>We've all eaten a good meal, checked our items and attunements, paid bills, given headpats to our pets, and gone to the bathroom. Time comes to head to the Locus and Fearghas casts <s>Disintegrate to teleport Plex to the afterlife</s> Plane Shift to transport us all to Mechanus! Emilio groans as the realm effect <strong>Clockwork Precision</strong> takes hold. On the landing platform of Gate C3H8 awaits a Guardian Golem. It's <strong>XM-7</strong>! We are prompted for our full names and business. <s>The Pebblepedia comes in clutch again</s>.</p><p>We follow XM-7 alongside the bronze wall bearing all the laws of Mechanus. One place in the wall is being repaired and… we see it continues below the floor, down to another walkway. Plex and me have a look at the laws in passing but Fearghas takes a moment to read. Kyrin asks XM-7 if any laws have changed since we last were here. The Golem replies no laws have changed, but over 300 laws have been added. We wonder what in the world could have caused these laws to be added. There is still no law allowing Plex to paint the walls on a whim. As XM-7 rattles out the new laws, one catches our attention; Entities, activities, or intentions relating to the <strong>Far Realm</strong> must be registered before entering. Emilio asks where to get registered for that, and is told to contact the Registration Office via Sending. But that would apply to his next visit, since we are already here.</p><p>Hmmmmmm.</p><p>\"Shut up and act normal,\" Kyrin advises. We decide to trust Master Kazzim to have made the necessary arrangements, and we get on the train to the <strong>Citadel of Resplendent Clockwork</strong>. We are led to Kazzim's workshop and XM-7 waits there as we knock at the door. Kess opens the door but… she looks and sounds different. Her eyes are the same, but she's replaced her mouth with machine parts.</p><p>She asks if we brought a pet. That's Shalkoc, he's smaller now… and green. I say it's best not to dwell on it too much and ask about a machine to keep Promise aloft. Kess is delighted we're coming around and using machines instead of life forms. Plex mutters \"You see now why I'm for the slave idea?\" Plex admits the island is flying with the life force or <strong>Air Elementals</strong>.</p><p>We begin explaining what we need; speed is not very important, we mostly need the island to stay aloft. Fearghas explains how the island is flying currently, and it goes way over our heads. Kess understands (with some disappointment) that we don't need massive engines, and just a power source. She knows of a power core that should last for about 2 years, and it's <strong>rechargeable</strong>. We ask how exactly to recharge it, and what is actually is. Kess' eyes light up and she begins explaining in a way that tells me absolutely nothing. Makes sense to Fearghas, he's nodding along.</p><p>Master Kazzim has offered to gift us the power core, if we can go retrieve it from the <strong>Warforged Factory</strong> it's been powering for 10 years. Emilio tiredly asks if anything happened in the factory. Kess admits there are suspicions of, ah, corrupted programming. The factory is endlessly producing corrupted Warforged, and if we removed the power core, well, we'd have a power core. Besides, the factory belongs to Master Kazzim-Aleph-1.</p><p>Well that helps.</p><p>Kess offers motor oil. Or… tea? Plex asks about the taste of it, but Kess doesn't have taste receptors. Doesn't need them. Plex grumbles, why doesn't HE get to play with his food? Kess reveals more and more Goblins are coming to live here. <strong>Lady Brigh</strong> seems to favour Goblins, their ingenuity is something to behold. They built the airships after all. Fearghas is not impressed.</p><p>We discuss <strong>Goblin engineering</strong>. I say I worry about the Goblins, they don't care enough for their own lives. Kess argues they don't have a reason to, their discoveries (and sacrifices) help the others progress. We have a tense conversation on the value of life and the contradiction of accepting death if you argue life is precious. I am getting really uncomfortable when Fearghas intervenes saying this is not why we're here.</p><p>I step back as Fearghas helps Shalkoc communicate his intentions to Kess, and they discuss engines. My heart is racing and I'm struggling to control my thoughts. Another conversation on life and death comes to mind. Clockwork. Undeath. Helping others. Sunlight at the bottom of the ocean.</p><p>I pull myself together as we board the airship and leave, with Kess' parting words \"Don't <strong>overload</strong> the power core!\" This is a lot like the Goblin airships… but greatly improved. We're inside a barge with only two tiny windows. And there is a double-bladed spike at the front. Huh. We fly over a pool of oil and waste, and the factory is built higher up on the gear, <strong>1000 feet</strong> above the waste heap below. Sirens blare as we approach and red lights flash, we hear cannon fire and the airship tilts sharply to one side. Another hit and the airship veers off-course. Emilio is at the window and sees we're about to crash into the cliff the factory is built upon. We can <strong>jump</strong> out to a small ledge… if we time it right.</p><p>Emilio communicates this to us, calm as a cucumber under pressure. Plex is not listening and only gets the cucumber part. Tiny Shalkoc is also hungry and the two green boys jump too early. Shalkoc doesn't mind because he can fly. Plex finds himself mid-air with a poor trajectory and casts <strong>Freedom of the Winds</strong> to fly back up. The rest of us land on the ledge, and the cannon turns towards us…</p><p>We take cover and stealth, poorly. Except Kyrin who still manages a 29 despite the realm effect, as she does. Emilio is spotted by the turret and hurries around the corner. I let Fearghas go before me, he is more sturdy than me. Plex runs ahead to a conveyor belt, he's hiding but Emilio can see him with <strong>Blood Sense</strong>. The conveyor belt is moving scraps of metal to a tiny chute, and a sound of automated hammering comes from behind it. Opposite the belt is a shut door. We've been spotted so… we've only got so much time.</p><p>Plex is trying to gauge whether he can block the scrap metal chute with an <strong>Immovable Object</strong>. He casts it at level 4 and the scrap metal begins to pile up. I beckon Shalkoc closer, ask him to watch over himself, and cast <strong>Death Ward</strong> on him. Fearghas asks Kyrin to check out the door. She sees a 3x3 pattern of numbers on the door (a number pad), the door has a handle but there is no keyhole. She puts her ear to the door and hears regular steps on the other side. 3 people, all stomping with the same clanking rhythm. She assumes Warforged. She tries finding clues to the password but… no luck.</p><p>Plex took a peek into the chute but came back with his eyebrows and part of his beard singed. Bad plan. Kyrin is scouting ahead and we follow her… we think. None of us can spot her. She comes to an edge and a sheer drop. The edge <strong>overhangs</strong> the drop slightly… She tiptoes forward and spots a conveyor belt coming from the neighbouring building. It carries heads, shoulders, knees of <strong>Warforged</strong>, still red-hot. The belt is moving slowly across the gap, and on the other side is another building which the conveyor belt moves into. Next to the conveyor belt is a walkway connecting the two buildings. She spots a massive rolling shutter door, and on the narrow platform in front of it are rails leading into the building through the gate, and below to an airship dock.</p><p>Kyrin establishes a link with <strong>Psychic Whispers</strong>, then climbs along the wall with the dexterity of a goat and a 33 on Acrobatics. A little jump down and she's got a much better view. Red searchlights cover the area, mounted on a glass half-dome. She sees a bit inside, looks like a control panel? There is someone inside, probably one of the three she heard earlier. There is an airship at the dock, and depowered Warforged standing in line, waiting to be shipped somewhere.</p><p>Aviana takes out a length of rope with great intent, and Shalkoc flies over to Kyrin carrying the rope, made much lighter by Plex. He wraps the rope around the walkway to be fastened while Aviana holds the other end. Plex goes first along the rope, then Emilio. I make my way onto the rope, and as I pass over the conveyor belt with the red-hot pieces of metal below… I can feel the heat and lose my balance. An invisible hand steadies me. Plex' telekinesis? I stammer \"thank you\" and scurry to safe ground.</p><p>Fearghas begins to make his way over, but also loses his balance. Just as he falls, Kyrin uses her <strong>Telekinetic Movement</strong> to float him over next to me. Aviana jumps over, of course, landing in the middle of everyone. Boom! Thunder damage. It's not too bad and Tiny Shalkoc's Death Ward doesn't trigger… yet. The alarm is still blaring but nothing is attacking us.</p><p>Fearghas takes a step towards the big gate, and stops dead before Emilio and Kyrin shout telepathic warnings at him. We sneak the other way, and Kyrin finds a door hanging ajar. She peeks through and sees an automaton and another door further in. The automaton turns towards her, and then past her and points to the door she is at. She hears footsteps approaching her! Kyrin yells at us telepathically to stay around the corner.</p><p>We roll initiative and Kyrin dashes around the corner to take cover and gets ready to attack. I take a step back and take the <strong>Dodge</strong> action. Aviana readies a <strong>Grapple</strong>. Plex squeezes into a space in front of me and casts <strong>Mage Hand</strong> just to have it out. Emilio ninja-runs behind Shalkoc. Fearghas drinks a <strong>Potion of Heroism</strong> and readies a <strong>Ray of Frost</strong>.</p><p>The door opens and all hell breaks loose! Aviana has been spotted as she is not hiding well. <s>The boobs are sticking out</s>. The Warforged moves around the corner and attacks Aviana with its Bladed Body! Then goes for a shield bash, and all our held actions trigger first. Kyrin shoots with the +2 bow, <strong>Sneak Attack</strong> damage! Aviana goes for the Grapple and gives the robit a squeeze. Fearghas fires off Ray of Frost. Only then does the robit get to shield bash our Harpy and misses. She is simply too fabulous. It attacks with a flail and hits once, then tries to jump backwards. Keyword tries. Aviana holds it in place.</p><p>Shalkoc is doing a cheerleader dance from the back lines. Kyrin steps forward and stabs with the Shard of True Ice. It would have been a crit, but the Warforged Juggernaut cannot be crit. It's still good damage, and she throws in a Psychic Blade but it misses. I cast <strong>Revelation Through Battle</strong> and find only an immunity to poison! I shout it out in the telepathic bond and then cast <strong>Hold Monster</strong>. It succeeds thanks to Borrowed Luck! Thank you Plex.</p><p>Another Warforged arrives and uses Inflict Distress on Kyrin and she makes the save, phew. The door next to Fearghas opens… and closes again. Whoever it was noped out. Plex bravely goes to cover our backs. Emilio begins with <strong>Vicious Mockery</strong> and calls the Warforged a clanker (hard R). It's very effective. Eldritch Blast times three but only one hits. Fearghas tries to open the door next to him but it's locked. Well… it's a metal door, and the robit behind it is metal too.</p><p>\"Fuck it,\" Fearghas says and runs the numbers in his head real quick. <strong>Lightning Bolt</strong>! It bounces down the corridor and hits three robits. The one I am holding auto-fails, another fails, and one succeeds. The Juggernaut drops to 0 HP and uses its reaction… <strong>Alchemical Failsafe</strong>. <s>Traumatic flashbacks from BG3</s>. It glows red, begins to tremble, and will explode at the beginning of its next turn!</p><p>Kyrin is hit with Inflict Distress again but saves. Then the Juggernaut explodes and Kyrin passes the save, takes no damage thanks to <strong>Evasion</strong>, but Aviana fails and takes full damage. It starts smelling like roasted chicken… oh no. Kyrin tells us the other Warforged locked the door.</p><p>We pause here to pick it up again next week. Stay warm and watch out for murder robits!</p>"
         }
       ]
     },
@@ -11448,7 +11444,7 @@
         {
           "name": "Spice List",
           "index": 0,
-          "htmlContent": "<table><thead><tr><th><strong>Spice</strong></th><th><strong>Uses Left</strong></th><th><strong>Effect</strong></th></tr></thead><tbody><tr><td><strong>Aloe Vera</strong></td><td>8</td><td>Reduces slashing damage by 5</td></tr><tr><td><strong>Cardamom</strong></td><td>13</td><td>Reduces poison damage by 5</td></tr><tr><td><strong>Chili Pepper</strong></td><td>2</td><td>+10 ft bonus to walking speed</td></tr><tr><td><strong>Eucalyptus</strong></td><td>15</td><td>Reduces lightning damage by 5</td></tr><tr><td><strong>Ginger</strong></td><td>0</td><td>+1 to Strength, Dexterity &amp; Constitution saving throws</td></tr><tr><td><strong>Ginko Leaves</strong></td><td>0</td><td>Gain <strong>1d4</strong> Intelligence, Wisdom, &amp; Charisma saving throw bonus</td></tr><tr><td><strong>Ginseng Root Powder</strong></td><td>0</td><td>Increases max HP by 30</td></tr><tr><td><strong>Lavender</strong></td><td>13</td><td>Reduces psychic damage by 5</td></tr><tr><td><strong>Licorice Root</strong></td><td>10</td><td>Reduces acid damage by 5</td></tr><tr><td><strong>Mustard Seeds</strong></td><td>7</td><td>Reduces bludgeoning damage by 5</td></tr><tr><td><strong>Rhubarb</strong></td><td>8</td><td>Reduces thunder damage by 5</td></tr><tr><td><strong>Saffron</strong></td><td>1</td><td>+2 bonus to initiative</td></tr><tr><td><strong>Sassafras</strong></td><td>1</td><td>Reduces fire damage by 5</td></tr><tr><td><strong>Star Anise</strong></td><td>0</td><td>Gain +2 bonus to AC</td></tr><tr><td><strong>Vanilla</strong></td><td>2</td><td>Reduces necrotic damage by 5</td></tr><tr><td><strong>Wasabi</strong></td><td>3</td><td>Reduces cold damage by 5</td></tr><tr><td><strong>Yarrow</strong></td><td>5</td><td>Reduces piercing damage by 5</td></tr></tbody></table>"
+          "htmlContent": "<table><thead><tr><th><strong>Spice</strong></th><th><strong>Uses Left</strong></th><th><strong>Effect</strong></th></tr></thead><tbody><tr><td><strong>Aloe Vera</strong></td><td>8</td><td>Reduces slashing damage by 5</td></tr><tr><td><strong>Cardamom</strong></td><td>13</td><td>Reduces poison damage by 5</td></tr><tr><td><strong>Chili Pepper</strong></td><td>0</td><td>+10 ft bonus to walking speed</td></tr><tr><td><strong>Eucalyptus</strong></td><td>13</td><td>Reduces lightning damage by 5</td></tr><tr><td><strong>Ginger</strong></td><td>1</td><td>+1 to Strength, Dexterity &amp; Constitution saving throws</td></tr><tr><td><strong>Ginko Leaves</strong></td><td>2</td><td>Gain <strong>1d4</strong> Intelligence, Wisdom, &amp; Charisma saving throw bonus</td></tr><tr><td><strong>Ginseng Root Powder</strong></td><td>0</td><td>Increases max HP by 30</td></tr><tr><td><strong>Lavender</strong></td><td>16</td><td>Reduces psychic damage by 5</td></tr><tr><td><strong>Licorice Root</strong></td><td>13</td><td>Reduces acid damage by 5</td></tr><tr><td><strong>Mustard Seeds</strong></td><td>7</td><td>Reduces bludgeoning damage by 5</td></tr><tr><td><strong>Rhubarb</strong></td><td>11</td><td>Reduces thunder damage by 5</td></tr><tr><td><strong>Saffron</strong></td><td>2</td><td>+2 bonus to initiative</td></tr><tr><td><strong>Sassafras</strong></td><td>1</td><td>Reduces fire damage by 5</td></tr><tr><td><strong>Star Anise</strong></td><td>0</td><td>Gain +2 bonus to AC</td></tr><tr><td><strong>Vanilla</strong></td><td>2</td><td>Reduces necrotic damage by 5</td></tr><tr><td><strong>Wasabi</strong></td><td>3</td><td>Reduces cold damage by 5</td></tr><tr><td><strong>Yarrow</strong></td><td>5</td><td>Reduces piercing damage by 5</td></tr></tbody></table>"
         },
         {
           "name": "Spider Recipe",
