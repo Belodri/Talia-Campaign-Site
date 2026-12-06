@@ -261,24 +261,29 @@
           "requirements": "Common Action"
         },
         {
-          "name": "Adept Forager",
-          "description": "<p>You have advantage on Survival checks and you add your Constitution modifier to these checks.</p>",
-          "requirements": "Elk Spirit"
+          "name": "Compelled Duel",
+          "description": "<p>Using your bonus action, you can roll an Intimidation check to challenge a single creature that can see you to a duel.</p><p>The DC against this ability is check's total.</p><p>The creature needs to make a Wisdom saving throw. On a failed save, it has to focus all of it's attention solely on you for it's next two turns.</p><p>Creatures with a Strength score that is higher than their Intelligence and Wisdom scores combined automatically fail this save.</p><p>Only one creature can be compelled to duel you at any given time.</p>",
+          "requirements": "Bear Spirit"
         },
         {
-          "name": "Battering Ram",
-          "description": "<p>When you take the Attack action on your turn, you can replace one of your attacks with a special charge attack.</p><p>You move up to 50 feet in a straight line that is 5 feet wide, stopping when you hit the first creature in your path. The creature must make a Strength saving throw (DC = 8 + your Strength modifier + your Constitution modifier + your proficiency bonus). On a failed save, the creature takes 1d12 + your Strength modifier bludgeoning damage and is knocked back a distance equal to how far you charged before hitting it (to a maximum of 50 feet).</p><p>﻿If the creature is knocked back into another creature or a solid object, additional effects occur based on the distance it was knocked back:</p><ul><li><p>Less than 30 feet: The creature is <span>Distracted</span> until the start of its next turn.</p></li><li><p>30 to 40 feet: The creature is <span>Restrained</span> until the end of its next turn.</p></li><li><p>More than 40 feet: The creature is <span>Paralyzed</span> until the end of its next turn.</p></li></ul><p>﻿If the creature collides with another creature, both creatures suffer the same effect.</p>",
-          "requirements": "Elk Spirit"
+          "name": "Intimidating Presence",
+          "description": "<p>You have advantage on Intimidation checks and you add your Strength modifier to Intimidation checks.</p>",
+          "requirements": "Bear Spirit"
         },
         {
-          "name": "Survival Instincts",
-          "description": "<p>Your walking speed is increased by 20ft, you have a 1d6 bonus to your initiative rolls and, as long as you aren't incapacitated, you cannot be surprised.</p><p>Using Battering Ram grants you an amount of temporary hit points equal to your barbarian level.</p>",
-          "requirements": "Elk Spirit"
+          "name": "Savage Taunt",
+          "description": "<p>Using your bonus action, you can roll an Intimidation check to present yourself as the biggest threat on the battlefield.</p><p>The DC against this ability is half the check's total, rounded up.</p><p>Hostile creatures within 20ft of you need to make a Wisdom saving throw. On a failed save, they have to focus all of their attention solely on you for their next two turns.</p><p>Creatures with a Strength score that is higher than their Intelligence and Wisdom scores combined automatically fail this save.</p>",
+          "requirements": "Bear Spirit"
         },
         {
-          "name": "Unstoppable",
-          "description": "<p>As long as you're not <span>Incapacitated</span>, your movement speed cannot be reduced and you are immune to being <span>Frightened</span>, <span>Restrained</span>, <span>Prone</span>, and <span>Grappled</span>.</p><p>Additionally, you can use Battering Ram to charge through and break solid objects, such as walls, up to 5ft thick. <br>You can also charge through and create holes in magical barriers this way if you succeed on a <span>Strength saving throw</span> against the caster's spell save DC. If the barrier requires concentration to maintain, breaking through it immediately ends the caster's concentration on the barrier.</p>",
-          "requirements": "Elk Spirit"
+          "name": "Ironfur",
+          "description": "<p>When you take damage from a melee attack, your damage resistances reflect half of the incoming damage back at the attacker instead of just preventing it.</p>",
+          "requirements": "Bear Spirit"
+        },
+        {
+          "name": "Survival of the Fittest",
+          "description": "<p>Immediately after you take damage during combat, you can choose to spend one of your hit dice to heal yourself for 1d12 + your Constitution modifier.</p><p>If you're below 50% health, this healing increases to 2d12 + 2x your Constitution modifier.</p><p>If you're below 25% health, this healing increases to 4d12 + 4x your Constitution modifier.</p>",
+          "requirements": "Bear Spirit"
         }
       ],
       "items": [
@@ -978,7 +983,7 @@
         {
           "name": "Potion of Heroism",
           "description": "<p><em>This blue potion bubbles and steams as if boiling.</em></p><p>When you drink this potion you gain 10 temporary hit points. Additionally you are under the effect of the Bless spell for 1 hour (no concentration required).</p>",
-          "carried": 5,
+          "carried": 4,
           "stored": 0,
           "typeLabel": "Potion",
           "category": "consumable",
@@ -1171,6 +1176,15 @@
           "stored": 0,
           "typeLabel": "Potion",
           "category": "consumable",
+          "requiresAttunement": false
+        },
+        {
+          "name": "Gleaming circuit from Warforged Juggernaught",
+          "description": "<p>Shiny object looking similar to a data-chip and made of circuits. It's also very shiny and could be used as a necklace weight, according to Aviana.</p>",
+          "carried": 1,
+          "stored": 0,
+          "typeLabel": "Loot",
+          "category": "loot",
           "requiresAttunement": false
         },
         {
@@ -2118,6 +2132,15 @@
           "stored": 0,
           "typeLabel": "Trinket",
           "category": "equipment",
+          "requiresAttunement": false
+        },
+        {
+          "name": "Reaping Claws",
+          "description": "<p>You sprout razor-sharp claws, which are natural weapons you can use to make unarmed strikes against creatures within 5 feet of you. You have proficiency with these weapons and can use your Charisma modifier for the attack and damage rolls made using these natural weapons.</p>",
+          "carried": 1,
+          "stored": 0,
+          "typeLabel": "Natural",
+          "category": "weapon",
           "requiresAttunement": false
         },
         {
@@ -4563,7 +4586,7 @@
           "name": "Potion of Maximum Power",
           "description": "<p><em>This glowing purple liquid smells of sugar and plum, but it has a muddy taste.</em></p><p>The first time you cast a damage-dealing spell of 4th level or lower within 1 minute after drinking the potion, instead of rolling dice to determine the damage dealt, you instead use the highest number possible for each die.</p>",
           "carried": 0,
-          "stored": 5,
+          "stored": 4,
           "typeLabel": "Potion",
           "category": "consumable",
           "requiresAttunement": false
@@ -4962,7 +4985,7 @@
         {
           "name": "Arrow",
           "description": "<p>Standard ammunition used for bows of all varieties. These mundane arrows are made of smooth wooden shafts with goose feather fletching and hammer metal bodkins.</p>",
-          "carried": 146,
+          "carried": 145,
           "stored": 0,
           "typeLabel": "Arrow (arrow)",
           "category": "consumable",
@@ -6916,7 +6939,7 @@
         },
         {
           "name": "Ice Knife",
-          "description": "<div><p>You create a shard of ice and fling it at one creature within range. Make a ranged spell attack against the target. On a hit, the target takes <span><span>1d10</span> piercing</span> damage. Hit or miss, the shard then explodes. The target and each creature within 5 feet of it must succeed on a Dexterity saving throw or take <span><span>2d6</span> cold</span> damage.</p><div><p></p></div></div><div><div><p><span><strong>At Higher Levels</strong></span></p><p>When you cast this spell using a spell slot of 2nd level or higher, the cold damage increases by <span><span>1d6</span> </span> for each slot level above 1st.</p></div></div>",
+          "description": "<p>You create a shard of ice and fling it at one creature within range. Make a ranged spell attack against the target. On a hit, the target takes <span><span>1d10</span> piercing</span> damage. Hit or miss, the shard then explodes. The target and each creature within 5 feet of it must succeed on a Dexterity saving throw or take <span><span>2d6</span> cold</span> damage.</p><p><em><strong>At Higher Levels.</strong></em> When you cast this spell using a spell slot of 2nd level or higher, the cold damage increases by <span><span>1d6</span> </span> for each slot level above 1st.</p>",
           "spellLevel": "1st Level",
           "range": "60 ft",
           "spellSchool": "Conjuration"
@@ -7916,15 +7939,6 @@
           "requiresAttunement": false
         },
         {
-          "name": "Breezeblossom",
-          "description": "<p>It’s petals will always be carried away by a gentle breeze, going as far to create one themselves if needed. This breeze disperses any magical cloud or fog effects.</p>",
-          "carried": 3,
-          "stored": 0,
-          "typeLabel": "Unusual Material",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
           "name": "Lost Page of Iggwilv",
           "description": "<p>This page of blank parchment has been ripped from the Demonomicon of Iggwilv, an expansive treatise documenting the Abyss's infinite layers and inhabitants, and the most thorough and blasphemous tome of demonology in the multiverse.</p><p><strong>Containment.</strong> While the page is blank and you're holding it, you can use an action to target a demon you can see that is trapped within a magic circle. The demon must make a <span>DC 20 Charisma</span> saving throw with disadvantage. On a failure, the demon is trapped within the page, which fills with writing detailing the demon's widely known name, its depravities, and other information (determined by the DM). On a successful save, the demon is unaffected and this action can't be used again until the next dawn.</p><p><strong>Possession.</strong> A trapped demon can attempt to possess you or any other humanoid creature that studied the page's script since the demon was contained. The demon's target must be asleep or otherwise unconscious, and must be on the same plane of existence as the page. The target must make a <span>DC 20 Charisma</span> saving throw. On a failure, the demon is freed from the page, which turns blank again, and possesses the target. The demon controls the possessed creature like a puppet and can release it as an action, in which case the demon appears in the closest unoccupied space. On a successful save, the demon can't use this feature again for 7 days.</p>",
           "carried": 2,
@@ -7957,6 +7971,15 @@
           "carried": 2,
           "stored": 0,
           "typeLabel": "Potion",
+          "category": "consumable",
+          "requiresAttunement": false
+        },
+        {
+          "name": "Breezeblossom",
+          "description": "<p>It’s petals will always be carried away by a gentle breeze, going as far to create one themselves if needed. This breeze disperses any magical cloud or fog effects.</p>",
+          "carried": 2,
+          "stored": 0,
+          "typeLabel": "Unusual Material",
           "category": "consumable",
           "requiresAttunement": false
         },
@@ -8411,15 +8434,6 @@
           "requiresAttunement": true
         },
         {
-          "name": "Cozy Elven blanket",
-          "description": "<p>A blanket provided by the Elven Embasy. <br>Its long and Cozy :3</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Loot",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
           "name": "Glyph That summons a Bone Dragon",
           "description": "<p>Glyphs from Vazzaks Lair, <br>summones an allied Bone dragon, Lasts an hour<br></p>",
           "carried": 1,
@@ -8444,15 +8458,6 @@
           "stored": 0,
           "typeLabel": "Treasure",
           "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Wind sponge sail glider 3000 fast eddition X",
-          "description": "<p>Save DC: 19 | Attack Bonus: 12</p><p><span><strong><span>Mechanism</span></strong></span></p><p>A maleshift sail made of fine quality Elven Cloth. Surprisingly strong against strong winds. Actually stearing it is mostly a thereticall consept.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Container",
-          "category": "container",
           "requiresAttunement": false
         },
         {
@@ -8494,343 +8499,35 @@
       ]
     },
     {
-      "name": "Shalkoc Zornaxc",
+      "name": "Tiny Shalkoc",
       "currency": {
-        "pp": 21005,
-        "gp": 103113,
-        "sp": 15,
+        "pp": 21000,
+        "gp": 100000,
+        "sp": 0,
         "cp": 0
       },
-      "spells": [
-        {
-          "name": "Command",
-          "description": "<div><p>You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. The spell has no effect if the target is undead, if it doesn't understand your language, or if your command is directly harmful to it.</p><p>Some typical commands and their effects follow. You might issue a command other than one described here. If you do so, the DM determines how the target behaves. If the target can't follow your command, the spell ends.</p><div><span> <span>Approach.</span></span> <p>The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you.</p></div><div><span> <span>Drop.</span></span> <p>The target drops whatever it is holding and then ends its turn.</p></div><div><span> <span>Flee.</span></span> <p>The target spends its turn moving away from you by the fastest available means.</p></div><div><span> <span>Grovel.</span></span> <p>The target falls <span>Prone</span> and then ends its turn.</p></div><div><span> <span>Halt.</span></span> <p>The target doesn't move and takes no actions. A flying creature stays aloft, provided that it is able to do so. If it must move to stay aloft, it flies the minimum distance needed to remain in the air.</p></div></div><div><div><span> <span>At Higher Levels.</span></span> <p>When you cast this spell using a spell slot of 2nd level or higher, you can affect one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.</p></div></div>",
-          "spellLevel": "1st Level",
-          "range": "60 ft",
-          "spellSchool": "Enchantment"
-        },
-        {
-          "name": "Speak with Dead",
-          "description": "<div><p>You grant the semblance of life and intelligence to a corpse of your choice within range, allowing it to answer the questions you pose. The corpse must still have a mouth and can't be undead. The spell fails if the corpse was the target of this spell within the last 10 days.</p><p>Until the spell ends, you can ask the corpse up to five questions. The corpse knows only what it knew in life, including the languages it knew. Answers are usually brief, cryptic, or repetitive, and the corpse is under no compulsion to offer a truthful answer if you are hostile to it or it recognizes you as an enemy. This spell doesn't return the creature's soul to its body, only its animating spirit. Thus, the corpse can't learn new information, doesn't comprehend anything that has happened since it died, and can't speculate about future events.</p></div>",
-          "spellLevel": "3rd Level",
-          "range": "10 ft",
-          "spellSchool": "Necromancy"
-        },
-        {
-          "name": "False Life",
-          "description": "<div><p>Bolstering yourself with a necromantic facsimile of life, you gain 1d4 + 4 temporary hit points.</p><p><span><strong>At Higher Levels.</strong> </span>When you cast this spell using a spell slot of 2nd level or higher, you gain 5 additional temporary hit points for each slot level above 1st.</p></div>",
-          "spellLevel": "1st Level",
-          "range": "Self",
-          "spellSchool": "Necromancy"
-        },
-        {
-          "name": "Gentle Repose",
-          "description": "<p>You touch a corpse or other remains. For the duration, the target is protected from decay and can't become undead.</p><p>The spell also effectively extends the time limit on raising the target from the dead, since days spent under the influence of this spell don't count against the time limit of spells such as raise dead.</p>",
-          "spellLevel": "2nd Level",
-          "range": "Touch",
-          "spellSchool": "Necromancy"
-        },
-        {
-          "name": "Cure Wounds (2nd Level)",
-          "description": "<div><p>A creature you touch regains a number of hit points equal to 2d8 + your spellcasting ability modifier. This spell has no effect on undead or constructs.</p></div><div><div><p><span>At Higher Levels.</span></p><p>When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d8 for each slot level above 1st.</p></div></div>",
-          "spellLevel": "2nd Level",
-          "range": "Touch",
-          "spellSchool": "Evocation"
-        },
-        {
-          "name": "Speak with Animals",
-          "description": "<div><p>You gain the ability to comprehend and verbally communicate with beasts for the duration. The knowledge and awareness of many beasts is limited by their intelligence, but at minimum, beasts can give you information about nearby locations and monsters, including whatever they can perceive or have perceived within the past day. You might be able to persuade a beast to perform a small favor for you, at the DM's discretion.</p><div></div></div>",
-          "spellLevel": "1st Level",
-          "range": "Self",
-          "spellSchool": "Divination"
-        },
-        {
-          "name": "Chameleon Skin",
-          "description": "<p>You imbue a creature you touch with pigment so that its skin, and anything it wears or carries, slowly shifts hues to match its surroundings For the duration, the target can take the Hide action as a bonus action on each of its turns, even when only lightly obscured</p><p>If the target did not move during its last turn, creatures have disadvantage on any Wisdom (<span>Perception</span>) checks made to see the target. Creatures who do not rely on sight, such as those with tremorsense, are immune to this effect.</p><p><em><strong>At Higher Levels.</strong></em></p><p>When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.</p>",
-          "spellLevel": "1st Level",
-          "range": "Touch",
-          "spellSchool": "Illusion"
-        },
-        {
-          "name": "Invisibility",
-          "description": "<div><p>A creature you touch becomes <span>Invisible</span> until the spell ends. Anything the target is wearing or carrying is <span>Invisible</span> as long as it is on the target's person. The spell ends for a target that attacks or casts a spell.</p><div></div></div><div><div><span> <span>At Higher Levels.</span></span> <p>When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.</p><div></div></div><div></div></div>",
-          "spellLevel": "2nd Level",
-          "range": "Touch",
-          "spellSchool": "Illusion"
-        },
-        {
-          "name": "Suggestion",
-          "description": "<div><p>You suggest a course of activity (limited to a sentence or two) and magically influence a creature you can see within range that can hear and understand you. Creatures that can't be <span>Charmed</span> are immune to this effect. The suggestion must be worded in such a manner as to make the course of action sound reasonable. Asking the creature to stab itself, throw itself onto a spear, immolate itself, or do some other obviously harmful act ends the spell.</p><p>The target must make a Wisdom saving throw. On a failed save, it pursues the course of action you described to the best of its ability. The suggested course of action can continue for the entire duration. If the suggested activity can be completed in a shorter time, the spell ends when the subject finishes what it was asked to do.</p><p>You can also specify conditions that will trigger a special activity during the duration. For example, you might suggest that a knight give her warhorse to the first beggar she meets. If the condition isn't met before the spell expires, the activity isn't performed.</p><p>If you or any of your companions damage the target, the spell ends.</p></div>",
-          "spellLevel": "2nd Level",
-          "range": "30 ft",
-          "spellSchool": "Enchantment"
-        },
-        {
-          "name": "Plant Growth",
-          "description": "<div><p>This spell channels vitality into plants within a specific area. There are two possible uses for the spell, granting either immediate or long-term benefits.</p><div><p></p></div><p>If you cast this spell using 1 action, choose a point within range. All normal plants in a 100-foot radius centered on that point become thick and overgrown. A creature moving through the area must spend 4 feet of movement for every 1 foot it moves.</p><p>You can exclude one or more areas of any size within the spell's area from being affected.</p><p>If you cast this spell over 8 hours, you enrich the land. All plants in a half-mile radius centered on a point within range become enriched for 1 year. The plants yield twice the normal amount of food when harvested.</p></div>",
-          "spellLevel": "3rd Level",
-          "range": "150 ft",
-          "spellSchool": "Transmutation"
-        },
-        {
-          "name": "False Vision",
-          "description": "<p>For the duration, you hide a target that you touch from divination magic. The target can be a willing creature, a place, or an object no larger than 10 feet in any dimension. If the target is targeted by any divination magic or perceived through a scrying spell's sensors, you are able to present the diviner with false information of your choice, as long as you are conscious at the time of the divination attempt. The target could appear to be in different circumstances, in one or more false locations, or completely undetectable.</p>",
-          "spellLevel": "4th Level",
-          "range": "Touch",
-          "spellSchool": "Illusion"
-        },
-        {
-          "name": "Insect Plague",
-          "description": "<div><p>Swarming, biting locusts fill a 20-foot-radius sphere centered on a point you choose within range. The sphere spreads around corners. The sphere remains for the duration, and its area is <span>lightly obscured</span>. The sphere's area is <span>difficult terrain</span>.</p><p>When the area appears, each creature in it must make a Constitution saving throw. A creature takes <span><span>4d10</span> piercing</span> damage on a failed save, or half as much damage on a successful one. A creature must also make this saving throw when it enters the spell's area for the first time on a turn or ends its turn there.</p><p></p></div><div><div><p><span><strong>At Higher Levels</strong></span></p><p>When you cast this spell using a spell slot of 6th level or higher, the damage increases by <span><span>1d10</span> </span> for each slot level above 5th.</p></div></div>",
-          "spellLevel": "5th Level",
-          "range": "300 ft",
-          "spellSchool": "Conjuration"
-        },
-        {
-          "name": "Modify Memory",
-          "description": "<p>You attempt to reshape another creature's memories. One creature that you can see must make a Wisdom saving throw. If you are fighting the creature, it has advantage on the saving throw. On a failed save, the target becomes <span>Charmed</span> by you for the duration. The <span>Charmed</span> target is <span>Incapacitated</span> and unaware of its surroundings, though it can still hear you. If it takes any damage or is targeted by another spell, this spell ends, and none of the target's memories are modified.</p><p>While this charm lasts, you can affect the target's memory of an event that it experienced within the last 24 hours and that lasted no more than 10 minutes. You can permanently eliminate all memory of the event, allow the target to recall the event with perfect clarity and exacting detail, change its memory of the details of the event, or create a memory of some other event.</p><p>You must speak to the target to describe how its memories are affected, and it must be able to understand your language for the modified memories to take root. Its mind fills in any gaps in the details of your description. If the spell ends before you have finished describing the modified memories, the creature's memory isn't altered. Otherwise, the modified memories take hold when the spell ends.</p><p>A modified memory doesn't necessarily affect how a creature behaves, particularly if the memory contradicts the creature's natural inclinations, alignment, or beliefs. An illogical modified memory, such as implanting a memory of how much the creature enjoyed dousing itself in acid, is dismissed, perhaps as a bad dream. The DM might deem a modified memory too nonsensical to affect a creature in a significant manner.</p><p>A remove curse or greater restoration spell cast on the target restores the creature's true memory.</p><p><em><strong>At Higher Levels.</strong></em></p><p>If you cast this spell using a spell slot of 6th level or higher, you can alter the target's memories of an event that took place up to 7 days ago (6th level), 30 days ago (7th level), 1 year ago (8th level), or any time in the creature's past (9th level).</p>",
-          "spellLevel": "5th Level",
-          "range": "30 ft",
-          "spellSchool": "Enchantment"
-        },
-        {
-          "name": "Mass Suggestion",
-          "description": "<p>You suggest a course of activity (limited to a sentence or two) and magically influence up to twelve creatures of your choice that you can see within range and that can hear and understand you. Creatures that can't be <span>Charmed</span> are immune to this effect. The suggestion must be worded in such a manner as to make the course of action sound reasonable. Asking the creature to stab itself, throw itself onto a spear, immolate itself, or do some other obviously harmful act automatically negates the effect of the spell.</p><p>Each target must make a Wisdom saving throw. On a failed save, it pursues the course of action you described to the best of its ability. The suggested course of action can continue for the entire duration. If the suggested activity can be completed in a shorter time, the spell ends when the subject finishes what it was asked to do.</p><p>You can also specify conditions that will trigger a special activity during the duration. For example, you might suggest that a group of soldiers give all their money to the first beggar they meet. If the condition isn't met before the spell ends, the activity isn't performed.</p><p>If you or any of your companions damage a creature affected by this spell, the spell ends for that creature.</p><p><em><strong>At Higher Levels.</strong></em></p><p>When you cast this spell using a 7th-level spell slot, the duration is 10 days. When you use an 8th-level spell slot, the duration is 30 days. When you use a 9th-level spell slot, the duration is a year and a day.</p>",
-          "spellLevel": "6th Level",
-          "range": "60 ft",
-          "spellSchool": "Enchantment"
-        },
-        {
-          "name": "Thorn Whip",
-          "description": "<div><p>You create a long, vine-like whip covered in thorns that lashes out at your command toward a creature in range. Make a melee spell attack against the target. If the attack hits, the creature takes <span><span>1d6</span> piercing</span> damage, and if the creature is Large or smaller, you pull the creature up to 10 feet closer to you.</p><div></div><p>This spell's damage increases by 1d6 when you reach 5th level (<span><span>2d6</span> </span>), 11th level (<span><span>3d6</span> </span>), and 17th level (<span><span>4d6</span> </span>).</p></div>",
-          "spellLevel": "Cantrip",
-          "range": "30 ft",
-          "spellSchool": "Transmutation"
-        },
-        {
-          "name": "Guardian of Nature",
-          "description": "<div><p>A nature spirit answers your call and transforms you into a powerful guardian. The transformation lasts until the spell ends. You choose one of the following forms to assume: Primal Beast or Great Tree.</p><p><span><strong>Primal Beast</strong></span></p><div><p>Bestial fur covers your body, your facial features become feral, and you gain the following benefits:</p></div><ul><li>Your walking speed increases by 10 feet.</li><li>You gain <span>Darkvision</span> with a range of 120 feet.</li><li>You make Strength-based attack rolls with advantage.</li><li>Your melee weapon attacks deal an extra <span><span>1d6</span> force</span> damage on a hit.</li></ul><p><span><strong>Great Tree</strong></span></p><div><p>Your skin appears barky, leaves sprout from your hair, and you gain the following benefits:</p></div><ul><li>You gain 10 temporary hit points.</li><li>You make Constitution saving throws with advantage.</li><li>You make Dexterity- and Wisdom-based attack rolls with advantage.</li><li>While you are on the ground, the ground within 15 feet of you is <span>difficult terrain</span> for your enemies.</li></ul></div>",
-          "spellLevel": "4th Level",
-          "range": "Self",
-          "spellSchool": "Transmutation"
-        }
-      ],
+      "spells": [],
       "features": [
         {
-          "name": "Green Dragon Heritage",
-          "description": "<p>You can, as a bonus action, consume any kind of poison before making a poison breath to apply it's effects to all targets hit.</p><p>Any target that fails the saving throw against your breath also fails the saving throw against the poison. Any that succeeds the saving throw against your breath, also succeeds the saving throw against the poison.</p><p>For the purposes of dealing damage you treat immunity to poison as resistance instead.</p>",
-          "requirements": "Dragonborn"
+          "name": "Amphibious",
+          "description": "<p>The dragon can breathe air and water.</p>",
+          "requirements": ""
         },
         {
-          "name": "Dangerous Breath",
-          "description": "<p>If you have access to a breath weapon attack from a class or subclass, you gain a number of resource-free uses per day equal to your proficiency modifier.</p><p>This replaces your Dragonborn's Breath Weapon.</p>",
-          "requirements": "Dragonborn"
+          "name": "Limited Telepathy",
+          "description": "<p>The pseudodragon can magically communicate simple ideas, emotions, and images telepathically with any creature within <strong>100 ft.</strong> of it that can understand a language.</p>",
+          "requirements": ""
         },
         {
-          "name": "Unarmored Defense (Monk)",
-          "description": "<div><p>Beginning at 1st level, while you are wearing no armor and not wielding a shield, your AC equals 10 + your Dexterity modifier + your Wisdom modifier.</p><div></div></div>",
-          "requirements": "Monk 1"
-        },
-        {
-          "name": "Martial Arts",
-          "description": "<div><p>Your practice of martial arts gives you mastery of combat styles that use unarmed strikes and monk weapons, which are  shortswords and any simple melee weapons that don't have the two-handed or heavy property.</p><div><p></p></div><p>You gain the following benefits while you are unarmed or wielding only monk weapons and you aren't wearing armor or wielding a  shield.</p><ul><li>You can use Dexterity instead of Strength for the attack and damage rolls of your unarmed strikes and monk weapons.</li><li>You can roll a d4 in place of the normal damage of your unarmed strike or monk weapon. This die changes as you gain monk levels, as shown in the Martial Arts column of the Monk table.</li><li>You can make one unarmed strike as a bonus action on each of your turns.</li></ul><p>Certain monasteries use specialized forms of the monk weapons. For example, you might use a club that is two lengths of wood connected by a short chain (called a nunchaku) or a sickle with a shorter, straighter blade (called a kama).</p></div>",
-          "requirements": "Monk 1"
-        },
-        {
-          "name": "Step of the Wind",
-          "description": "<p>You can spend 1 ki point to both Dash and Dodge as a single bonus action on your turn.</p>",
-          "requirements": "Monk 2"
-        },
-        {
-          "name": "Flurry of Blows",
-          "description": "<div><p>You can spend 1 ki point to make two quick unarmed strikes as a bonus action.</p></div>",
-          "requirements": "Monk 2"
-        },
-        {
-          "name": "Unarmored Movement",
-          "description": "<div><p>Starting at 2nd level, your speed increases by 10 feet while you are not wearing armor or wielding a shield. This bonus increases when you reach certain monk levels, as shown in the Monk table.</p><p>At 9th level, you gain the ability to move along vertical surfaces and across liquids on your turn without falling during the move.</p></div>",
-          "requirements": "Monk 2"
-        },
-        {
-          "name": "Deflect Missiles",
-          "description": "<p>Whenever you are attacked by a ranged weapon attack, you can spend 1 Ki point to deflect or catch the missile. When you do so, the damage you take from the attack is reduced by 1d10 + your Dexterity modifier + your monk level.</p><p>If you have at least one free hand and if the missile is small enough for you to hold in one hand, you catch it and can immediately throw it back at your attacker.</p><p>The attack you make to do so is a ranged attack with unlimited range but counts as an unarmed strike for all other purposes.</p><p></p><p>Starting at 10th level, you can use this feature when you're hit by both ranged spell attacks as well as ranged weapon attacks.</p>",
-          "requirements": "Monk 3"
-        },
-        {
-          "name": "Slow Fall",
-          "description": "<div><p>Beginning at 4th level, you can use your reaction when you fall to reduce any falling damage you take by an amount equal to five times your monk level: 0</p><p></p></div>",
-          "requirements": "Monk 4"
-        },
-        {
-          "name": "Extra Attack",
-          "description": "<div><p>Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.</p></div>",
-          "requirements": "Monk 5"
-        },
-        {
-          "name": "Evasion",
-          "description": "<p>Your instinctive agility lets you dodge out of the way of certain area effects, such as a blue dragon's lightning breath or a fireball spell. <br>When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw, and only half damage if you fail.</p>",
-          "requirements": "Monk 7"
-        },
-        {
-          "name": "Stillness of Mind",
-          "description": "<div><p>You can use your action to end any effects on yourself that are causing you to be <span>Charmed</span> or <span>Frightened</span>.</p></div>",
-          "requirements": "Monk 7"
-        },
-        {
-          "name": "Draconic Presence",
-          "description": "<p>If you fail a Charisma (Intimidation) or Charisma (Persuasion) check, you can use your reaction to reroll the check, as you tap into the mighty presence of dragons. You can use this feature a number of times equal to your proficiency bonus.</p>",
-          "requirements": "Monk 3 (Way of the Ascendant Dragon)"
-        },
-        {
-          "name": "Wings Unfurled",
-          "description": "<div><p>As a bonus action, you can unfurl draconic wings from your back for 1 minute, giving yourself a flying speed equal to your walking speed.</p><p>You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a short rest.</p></div>",
-          "requirements": "Monk 6 (Way of the Ascendant Dragon)"
-        },
-        {
-          "name": "Poisoner",
-          "description": "<p>When you make a damage roll that deals poison damage, it ignores resistance to poison damage. If you would otherwise treat immunity to poison damage as resistance, you now ignore immunity to poison damage as well.</p>",
-          "requirements": "Feat"
-        },
-        {
-          "name": "Chromatic Hardening",
-          "description": "<p>At the end of your turn, if you've dealt damage of at least 4 different chromatic damage types (acid, cold, fire, lightning, or poison) during your turn, you gain temporary hit points equal to your level.</p>",
-          "requirements": "Dragonborn"
-        },
-        {
-          "name": "Breath of the Dragon",
-          "description": "<p>You can channel destructive waves of energy, like those created by the dragons you emulate. When you take the Attack action on your turn, you can replace one of the attacks with an exhalation of draconic energy in a 20-foot cone or a 30-foot line that is 5 feet wide. Choose a damage type: acid, cold, fire, lightning, or poison. Each creature in that area must make a Dexterity saving throw against your Ki save DC, taking damage of the chosen type equal to two rolls of your Martial Arts die on a failed save, or half as much damage on a successful one.</p><p>The damage of this feature increases to three and four rolls of your Martial Arts die at 11th and 17th level respectively.</p><p>You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest. Alternatively you can spend 2 Ki points to use this feature.</p>",
-          "requirements": "Monk 3 (Way of the Ascendant Dragon)"
-        },
-        {
-          "name": "Purity of Body",
-          "description": "<p>Your mastery of the Ki flowing through you makes you immune to disease and allows you to use your Deflect Missiles feature on ranged spell attacks as well as ranged weapon attacks.</p>",
-          "requirements": "Monk 9"
-        },
-        {
-          "name": "Shifting Stances",
-          "description": "<blockquote><p>For centuries, great warriors have looked to nature to find inspiration in battle. Countless monastic orders have crafted intricate unarmed fighting styles based on the deadliness and grace of natural creatures.</p></blockquote><p>You can spend 1 Ki to enter a stance or shift from one to another, imitating the movements of the creature that inspired the stance's style. This stance lasts until you choose to end it, until you enter a different stance, or until combat ends.</p><p>You can enter a stance, change to a different stance, or end a stance only once per turn as a free action.</p>",
-          "requirements": "Monk 10"
-        },
-        {
-          "name": "Mantis Style",
-          "description": "<blockquote><p>Based on the hunting techniques of the praying mantis, practitioners of this style fight with their hands turned down to emulate the insect’s sharp grasping forelimbs. Mantis style uses precise, accurate strikes to pinpoint an opponent’s vital areas, such as eyes, throat, and pressure points.</p></blockquote><p>Embodying the style of the mantis, lets you add your proficiency bonus to your regular Ki save DC when you use Stunning Strike but the style also reduces your AC by an amount equal to your proficiency bonus.</p>",
-          "requirements": "Monk 10"
-        },
-        {
-          "name": "Tiger Style",
-          "description": "<blockquote><p>This style seeks to emulate the power and fury of the great tiger. Practitioners use their hands like claws, perfecting overpowering double hand strikes and driving attack chains.</p></blockquote><p>The tiger style adds an amount of damage equal to your proficiency bonus to all natural weapon attacks you make but reduces your Ki save DC by the same amount.</p>",
-          "requirements": "Monk 10"
-        },
-        {
-          "name": "Turtle Style",
-          "description": "<blockquote><p>Channeling the turtle’s legendary defense, practitioners of this style adopt a low, stable posture. Mobility is reduced, but they become a bastion of defense, capable of withstanding powerful strikes with calm composure.</p></blockquote><p>The turtle style grants you a bonus to your AC equal to your proficiency bonus but the maximum distance you can move during each of your turns is limited to a number of feet equal to 5 times your proficiency bonus.</p>",
-          "requirements": "Monk 10"
-        },
-        {
-          "name": "Mythic Power",
-          "description": "<blockquote><p>The path of the Dragon is reserved for those of draconic bloodline, heirs to the divine legacy of Tiamat and Bahamut. This journey represents a rite of passage, unlocking the raw power and profound wisdom inherent in their heritage. From the awakening of their ancestral essence to a final, awe-inspiring transformation into a dragon, the path embodies the might and majesty of the ancient legends.</p></blockquote><p>Mythic characters can draw upon a wellspring of power to accomplish amazing deeds and cheat fate. This power is used by a number of different abilities.</p><p>You can expend an amount of mythic power equal to 2 + twice your mythic rank, and you regain all expended mythic power when you finish an extended rest.</p><p>This amount is your maximum amount of mythic power. If an ability allows you to regain uses of your mythic power, you can never have more than this amount.</p>",
-          "requirements": "Mythic Dragon 1"
-        },
-        {
-          "name": "Legendary Resistance",
-          "description": "<p>You can expend 1 Mythic Power as a free action to immediately gain and use <span>Legendary Resistance</span>.</p>",
-          "requirements": "Mythic Dragon 1"
-        },
-        {
-          "name": "Rejuvenation",
-          "description": "<p>Upon your death, if your life essence is not captured, it returns to your hoard, where it coalesces into an egg. Any items you were wearing or carrying at the time of death are also recalled to your hoard. After 1d10 days, the egg hatches, and you are reborn as a tiny pseudodragon, retaining all memories from your previous lives.</p><p>After an additional 1d20 days, your pseudodragon form grows to small size. Another 1d20 days later, you are fully restored and can transform back into your dragonborn form, regaining all features and abilities you possessed before your death.</p>",
-          "requirements": "Mythic Dragon 1"
-        },
-        {
-          "name": "Ki",
-          "description": "<div><p>Your training allows you to harness the mystic energy of ki. Your access to this energy is represented by a number of ki points, the maximum number of which is equal to your monk level.</p><p>You can spend these points to fuel various ki features.</p><p>When you spend a ki point, it is unavailable until you finish a short or long rest, at the end of which you draw all of your expended ki back into yourself. You must spend at least 30 minutes of the rest meditating to regain your ki points.</p><p>Some of your ki features require your target to make a saving throw to resist the feature's effects. The saving throw DC is calculated as follows:</p><p></p><div><p><strong>Ki save DC</strong> = 8 + your proficiency bonus + your Wisdom modifier</p><p></p></div></div>",
-          "requirements": "Monk 2"
-        },
-        {
-          "name": "Aspect of the Wyrm",
-          "description": "<p>The power of your draconic spirit now radiates from you, warding your allies.</p><p>As a bonus action, you create an aura around you that lasts for 1 minute and gives you and your allies within 20 feet of you resistance against all chromatic damage types: acid, cold, fire, lightning, and poison.</p><p>Once you use this ability, you can't use it again until you finish a long rest, unless you expend 4 Ki points to use it again.</p>",
-          "requirements": "Monk 11 (Way of the Ascendant Dragon)"
-        },
-        {
-          "name": "Gift of the Metallic Dragon",
-          "description": "<div><p>You've manifested some of the power of metallic dragons, granting you the following benefits:</p><div><div><ul><li><p><span>Ability Score Increase.</span> Increase your Intelligence, Wisdom, or Charisma by 1, to a maximum of 20. (WIS)</p></li><li><p><span>Draconic Healing.</span> You can cast the <strong>Cure Wounds</strong> spell at 2nd level without expending a spell slot. Once you cast this spell in this way, you can't do so again until you finish a long rest. The spell's spellcasting ability is the ability increased by this feat.</p></li><li><p><span>Protective Wings.</span> You can manifest protective wings that can shield you or others. When you or another creature you can see within 5 feet of you is hit by an attack roll, you can use your reaction to manifest spectral wings from your back for a moment. You grant a bonus to the target's AC equal to your proficiency bonus (<span>@prof</span>) against that attack roll, potentially causing it to miss. You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p></li></ul></div></div></div>",
-          "requirements": "Feat"
-        },
-        {
-          "name": "Chef",
-          "description": "<div><p>Time spent mastering the culinary arts has paid off, increasing your Dexterity score by 1, to a maximum of 20, and granting you proficiency with cook's utensils if you didn't already have it.</p></div><p>If you have ingredients and cook's utensils on hand, you can prepare up to 10 meals during one hour of dedicated work or as part of a short or long rest. Each meal requires one food and, optionally, one spice.</p><p>When preparing a meal, you can choose to enhance either its restorative or preventative properties, granting it one of the following benefits:</p><ul><li><p><strong>Restorative</strong>. The creature regains a number of hit points equal to 1d8 * your proficiency bonus.</p></li><li><p><strong>Preventative</strong>. The creature gains a number of temporary hit points equal to 2d4 * your proficiency bonus.</p></li></ul><p>Meals retain these enhanced properties only while fresh, meaning they must be consumed within 30 minutes of preparation. A creature that consumes a fresh meal gains the selected benefit as well as the effect of any spice used to flavor the meal.</p><p>A creature can benefit from only one enhanced meal per rest period.</p><h1>Spice List</h1>",
-          "requirements": "Feat"
-        },
-        {
-          "name": "Instinctive Greed",
-          "description": "<p>You develop an innate urge to accumulate wealth and amass a hoard of treasure in a single location, jealously guarding it from friend and foe alike.</p><p>If the total value of coins (platinum, gold, electrum, silver, and copper) and loot in your hoard exceeds the total value of coins and loot you carry on your person, you gain the following benefits:</p><ul><li><p>When you deal poison damage, you deal additional poison damage equal to your mythic rank. This bonus is doubled when you deal poison damage with your breath weapon.</p></li><li><p>Gain a bonus to <span>Charisma (Deception)</span>, <span>Charisma (Intimidation)</span>, <span>Charisma (Persuasion)</span>, <span>Wisdom (Insight)</span>, <span>Wisdom (Perception)</span>, and <span>Dexterity (Stealth)</span> checks equal to your mythic rank.</p></li></ul><p>If the total value of your hoard exceeds the combined value of coins and loot carried by you and all other party members, all bonuses granted by this feat are doubled.</p>",
-          "requirements": "Mythic Dragon 2"
-        },
-        {
-          "name": "Mystifying Miasma",
-          "description": "<p>As an action, you can expend 1 Mythic Power to create a cloud of mind-altering fog in a 1-mile radius that lasts for 1 hour.</p><p>The fog lightly obscures the area, and creatures inside it are unaware of their minds and senses being distorted by the miasma unless they are either immune to <span>Illusion</span> or <span>Enchantment</span> magic, succeed on a <span>DC 30 Intelligence (Investigation)</span> or <span>DC 30 Wisdom (Perception)</span> check, or possess <span>Truesight</span>. Even if a creature becomes aware of the miasma’s mind-altering properties, they still suffer its effects as long as they remain within the fog.</p><p>The miasma distorts the mind and senses of other creatures while enhancing your ability to take advantage of their altered state of mind. While inside the area:</p><ul><li><p>You have advantage on saving throws against being <span>Charmed</span> or <span>Frightened</span> as well as on <span>Dexterity (Stealth)</span>, <span>Wisdom (Perception)</span>, <span>Wisdom (Insight)</span>, and <span>Charisma (Deception)</span> checks.</p></li><li><p>Other creatures have disadvantage on saving throws against being <span>Charmed</span> or <span>Frightened</span> as well as on <span>Wisdom (Perception)</span>, <span>Wisdom (Insight)</span>, and <span>Wisdom (Survival)</span> checks.</p></li></ul><p>Additionally, when you see a creature within the miasma make an attack, you can use your reaction to manipulate their perception, causing them to mistake another creature of your choice for their intended target, provided the new target is a valid option for the attack (e.g., within range). If the attacker is aware of the miasma's mind altering properties, they can make a <span>Wisdom saving throw</span> against your ki save DC to avoid the redirection of that attack.</p>",
-          "requirements": "Mythic Dragon 2"
-        },
-        {
-          "name": "Jump",
-          "description": "<p>Using your bonus action, you can jump up to @talia.jumpDistance ft.</p>",
-          "requirements": "Common Action"
-        },
-        {
-          "name": "Grapple",
-          "description": "<p>When you want to grab a creature or wrestle with it, you can use the Attack action to make a special melee attack, a grapple. If you're able to make multiple attacks with the Attack action, this attack replaces one of them. The target of your grapple must be no more than one size larger than you, and it must be within your reach.</p><p>Using at least one free hand, you try to seize the target by making a grapple check, a <span>Strength (Athletics) check</span> contested by the target's <span>Strength (Athletics) check</span> or <span>Dexterity (Acrobatics) check</span> (the target chooses the ability to use). You succeed automatically if the target is incapacitated. If you succeed, you subject the target to the <span>Grappled</span> effect. The condition specifies the things that end it, and you can release the target whenever you like (no action required).</p>",
-          "requirements": "Common Action"
-        },
-        {
-          "name": "Dodge",
-          "description": "<p>When you take the Dodge action, you focus entirely on avoiding attacks. Until the start of your next turn, any attack roll made against you has disadvantage if you can see the attacker, and you make Dexterity saving throws with advantage. You lose this benefit if you are incapacitated (as explained in the appendix) or if your speed drops to 0.</p>",
-          "requirements": "Common Action"
-        },
-        {
-          "name": "Stunning Strike",
-          "description": "<p>You can interfere with the flow of ki in an opponent's body. When you hit another creature with a melee weapon attack, you can spend 1 ki point to attempt a stunning strike. The target must succeed on a Constitution saving throw or be <span>Stunned</span> until the end of your next turn.</p>",
-          "requirements": "Monk 5"
-        },
-        {
-          "name": "Hand of Healing",
-          "description": "<p>As an action, you can spend 2 ki points to touch a willing creature and roll two Martial Arts die. The target creature regains a number of hit points equal to the number rolled plus your proficiency bonus plus your Wisdom modifier.</p><p>When you do so, you can also end one <span>disease</span> or one of the following conditions affecting the creature: <span>Blinded</span>, <span>Deafened</span>, <span>Paralyzed</span>, <span>Poisoned</span>, or <span>Stunned</span>.</p><p>This replaces your Quickened Healing feature.</p>",
-          "requirements": "Monk 13"
-        },
-        {
-          "name": "Diamond Soul",
-          "description": "<p>Beginning at 14th level, your mastery of ki grants you proficiency in all saving throws. Additionally, whenever you make a saving throw and fail, you can spend 1 ki point to reroll it and take the second result.</p>",
-          "requirements": "Monk 14"
-        },
-        {
-          "name": "Mastery of Death",
-          "description": "<p>At 15th level, your ki sustains you, allowing you to escape death's grasp. When you are reduced to 0 hit points, you can use your reaction to expend 1 ki point to fall to 1 hit point instead.</p>",
-          "requirements": "Monk 15"
-        },
-        {
-          "name": "Surge Check",
-          "description": "",
-          "requirements": "Common Action"
-        },
-        {
-          "name": "Draconic Form",
-          "description": "<p>As an action, you can expend 1 Mythic Power to take on the shape of your true draconic form. You can use an action to revert back to your humanoid form. You automatically revert if you drop to zero hit points or die.</p><p>While in your Draconic Form, the following rules apply:</p><p><em><strong>Statistics.</strong></em> Your game statistics are replaced by the statistics of a Young Dragon, but you retain your alignment, personality, and Intelligence, Wisdom, and Charisma scores. You also retain your hit points and hit dice, and all of your skill and saving throw proficiencies.</p><p><em><strong>Features.</strong></em> You retain the benefit of any features from your class, race, or other source and can use them if the new form is physically capable of doing so.</p><p><em><strong>Equipment.</strong></em> Your equipment doesn't change size or shape to match your new form. Any equipment your new form can't wear merges into your body and has no effect until you revert.</p><p><em><strong>Green Dragon Features.</strong> </em>You gain the following features.</p><ul><li><p><em><strong>Bite. </strong></em>Your fangs are magical natural weapons. When you hit a target with a melee attack with this weapon, the target takes 2d10 + your Strength modifier slashing + 2d6 poison damage and must succeed on a Constitution saving throw (DC = 8 + your Constitution modifier + your proficiency bonus) or become Poisoned until the start of your next turn.</p></li><li><p><em><strong>Claw. </strong></em>Your claws are magical natural weapons that have a reach of 10 feet. When you hit a target with a melee attack with this weapon, the target takes 2d8 + your Strength modifier slashing damage and if the target is smaller than you, you can force the target to make a Strength saving throw (DC = 8 + your Strength modifier + your proficiency bonus) or become Grappled by you.</p></li><li><p><em><strong>Tail Swipe. </strong></em>Your tail is magical natural weapon that has a reach of 15 feet. When you hit a target with a melee attack with this weapon, the target takes 2d8 + your Strength modifier bludgeoning damage and must succeed on a Strength saving throw (DC = 8 + your Strength modifier + your proficiency bonus) or be knocked 10 feet away from you in straight line.</p></li><li><p><em><strong>Poison Breath (Recharge 5-6). </strong></em>When you take the Attack action on your turn, you can replace one of the attacks with an exhalation of poisonous gas in a 30-foot cone. Each creature in that area must make a Constitution saving throw (DC = 8 + your Constitution modifier + your proficiency bonus), taking 12d6 poison damage on a failed save, or half as much damage on a successful one.</p></li><li><p><em><strong>Amphibious.</strong> </em><span>You can breathe air and water.</span></p></li><li><p><em><strong>Flyby. </strong></em>Y<span>ou don't provoke opportunity attacks when you flies out of an enemy's reach.</span></p></li></ul>",
-          "requirements": "Mythic Dragon 3"
-        },
-        {
-          "name": "Innate Spellcasting",
-          "description": "<p>You can innately cast certain spells, which are determined by your draconic color. Each spell can be cast once per long rest and requires no material components. While you are in your lair, you can cast these spells without limit. Your spellcasting ability for these spells is Constitution.</p><p><em><strong>Green Dragon Spells. </strong></em>Chameleon Skin, Suggestion, Invisibility, Plant Growth, False Vision, Insect Plague, Modify Memory, Mass Suggestion</p>",
-          "requirements": "Mythic Dragon 3"
-        },
-        {
-          "name": "Shove",
-          "description": "<p>Using a bonus action, you can shove a creature to push it away from you.</p><p>The target of your shove must be no more than one size larger than you, and it must be within your reach. You make a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check (the target chooses the ability to use). You succeed automatically if the target is incapacitated. </p><p>If you succeed, you push the target 5 feet backwards, away from you. For each size category you are larger than the target, this distance increases by an additional 5 feet.</p>",
-          "requirements": "Common Action"
+          "name": "Keen Senses",
+          "description": "<p>The pseudodragon has<strong> advantage </strong>on Wisdom (Perception) checks that rely on sight, hearing, or smell.</p>",
+          "requirements": ""
         }
       ],
       "items": [
         {
-          "name": "Unarmed Strike (Draconic Strike)",
-          "description": "<h5>Draconic Strike</h5><p>When you damage a target with an unarmed strike, you can change the damage type to acid, cold, fire, lightning, or poison.</p>",
+          "name": "Sting",
+          "description": "<p>Melee Weapon Attack:+4 to hit,, 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage.</p><p>The target must succeed on a DC 11 Constitution saving throw or become poisoned for 1 hour. If the saving throw fails by 5 or more, the target falls unconscious for the same duration, or until it takes damage or another creature uses an action to shake it awake.</p>",
           "carried": 1,
           "stored": 0,
           "typeLabel": "Natural",
@@ -8838,651 +8535,39 @@
           "requiresAttunement": false
         },
         {
-          "name": "Traveler's Clothes",
-          "description": "",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Clothing",
-          "category": "equipment",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Cook's Utensils",
-          "description": "<p>These special tools include the items needed to pursue a craft or trade in cookery.</p>\n<p>Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Artisan's Tools",
-          "category": "tool",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Figurine of a Rat",
-          "description": "<p>Conjure a rat familiar as if casting the spell \"Find Familiar\". You can have up to three rats summoned at a time and familiars summoned by this item can telepathically communicate with you and share their visual or auditory senses while they are within 1 mile of you.</p><p>You can use this item to conjure a rat familiar 6 times before you have to recharge it by offering up a ratatouille worth 100gp.</p><p>If these familiars get within 10ft of a gargantuan sized creature before being noticed by it, they can scare it.</p><p>- One rat doing so frightens the creature for one round.</p><p>- Two rats doing so stuns the creature for one round.</p><p>- Three rats doing so paralyses the creature for one round.</p><p>These effects bypass any condition immunities the creature might have.Once a creature has been affected this way, it becomes immune to being frightened, stunned or paralysed this way again for 24 hours.</p><p>Note: Each activation of this item summons one familiar; to recharge it please notify the DM).</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "equipment",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Potion of Legendary Resistance",
-          "description": "<p><em>The way the potion shimmers is not unlike looking through a kaleidoscope.</em></p><p>When you drink this potion, you gain one Legendary Resistance for 8 hours. Spending it allows you to nullify the effect a single attack, spell, or ability would have on you.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Potion",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Spidi thing like corpe",
-          "description": "",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Loot",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Slumbering Dragon Vessel",
-          "description": "<p>This vessel can be a potion bottle, drinking horn, or other container meant to hold a liquid.</p><p>As a bonus action, if the vessel is empty, you can speak the command word to fill the vessel with one of the following (your choice): ale, olive oil, a potion of healing, or a potion of climbing. Once this property is used, it can't be used until you finish a long rest.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Potion",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "+3 Dragonhide Belt",
-          "description": "<div><i>(requires attunement by a monk)</i></div>\n\t\t<div><p>This finely detailed belt is made of dragonhide. While wearing it, you gain a +3 bonus to the saving throw DCs of your ki features. In addition, you can use an action to regain ki points equal to a roll of your Martial Arts die. You can't use this action again until the next dawn.</p></div>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "equipment",
-          "requiresAttunement": true
-        },
-        {
-          "name": "Fine Clothes",
-          "description": "<p>Formal outfits for the entire party, except Plex which is too big in size.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Clothing",
-          "category": "equipment",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Circlet of Wisdom",
-          "description": "<p>This circlet grants a +2 bonus to the wearer’s Wisdom score when attuned.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "equipment",
-          "requiresAttunement": true
-        },
-        {
-          "name": "Drunken Brawler's Dancing Shoes",
-          "description": "<p>When a creature misses you with a melee attack, you can spend 1 Ki to cause that attack to hit one creature of your choice that you can see within 5ft.</p><p>If the attack missed you by 5 or more, you regain 1 Ki.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Clothing",
-          "category": "equipment",
-          "requiresAttunement": true
-        },
-        {
-          "name": "Handwraps of Swift Strikes",
-          "description": "<p>When you use Flurry of Blows and both attacks hit, you can immediately make one additional unarmed strike as a free action.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Clothing",
-          "category": "equipment",
-          "requiresAttunement": true
-        },
-        {
-          "name": "Tiamat's Tear",
-          "description": "<p>Only a dragonborn of royal blood can use this unique gemstone to command the movements of the flying island Nabu-Anshar.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Gemstone",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Wyrmreaver Gauntlets",
-          "description": "<div><p><em>Requires attunement by a monk</em></p><p>Originally crafted for ground-bound giant brawlers to fight against dragons and other enormous predators of the sky, these studded gauntlets are engraved with the dragon rune.</p><p>While you are wearing these gauntlets, your unarmed strike deals an additional <span><span>1d6</span> force</span> damage on a hit.</p><p><strong>Guarding Runes</strong></p><p>You have resistance to one of the following damage types of your choice: acid, cold, fire, lightning, or poison. You can change the chosen type when you finish a long rest.</p><div><p><span><strong>Invoking the Runes</strong></span></p><p>As a bonus action, you can invoke the gauntlets' runes and summon two enormous spectral fists that envelop the gauntlets and mimic your hand motions. The fists can also launch themselves to strike distant opponents, returning immediately to your space after they hit or miss.</p><p>The fists last for 1 minute or until you are <span>Incapacitated</span>. While the spectral fists are active, unarmed strikes you make on your turn have a reach of 30 feet, and when you hit a creature with an opportunity attack made with your unarmed strike, the creature must succeed on a <span>DC 11 Strength saving throw</span> or fall <span>Prone</span>.</p><p>Once the runes have been invoked, they can't be invoked again until the next dawn.</p></div></div>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Clothing",
-          "category": "equipment",
-          "requiresAttunement": true
-        },
-        {
-          "name": "Ring of Free Action",
-          "description": "<div><p>While you wear this ring, <span>difficult terrain</span> doesn't cost you extra movement. In addition, magic can neither reduce your speed nor cause you to be <span>Paralyzed</span> or <span>Restrained</span>.</p></div>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "equipment",
-          "requiresAttunement": true
-        },
-        {
-          "name": "Activated: Greater Invisibility - 4th",
-          "description": "<table><tbody><tr><td><p><strong>4th Level</strong></p></td></tr></tbody></table><div><p>You or a creature you touch becomes <span>Invisible</span> until the spell ends. Anything the target is wearing or carrying is <span>Invisible</span> as long as it is on the target's person.</p></div>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Spell Gem",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Potion of Cold Resistance",
-          "description": "<p><em>The potion is a plain indescriminate color and smells slightly foul.</em></p><p>When you drink this potion, you gain resistance to Cold type damage for 1 hour.</p>",
-          "carried": 3,
-          "stored": 0,
-          "typeLabel": "Potion",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Ale",
-          "description": "",
-          "carried": 1,
-          "stored": 1,
-          "typeLabel": "Food",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Dragon \"Eyelashes\"",
-          "description": "<p>Actually are Eyelids.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Loot",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Snack Pack",
-          "description": "<p><em>Wondrous item</em></p><p>This bag can only hold food items, keeping them fresh indefinitely.</p><p>This bag has an interior space considerably larger than its outside dimensions, roughly 2 feet in diameter at the mouth and 4 feet deep. The bag can hold up to 500 pounds, not exceeding a volume of 64 cubic feet. The bag weighs 3 pounds, regardless of its contents. Retrieving an item from the bag requires an action.</p><p>If the bag is overloaded, pierced, or torn, it ruptures and is destroyed, and its contents spill forth unharmed. If the bag is turned inside out, its contents spill forth, unharmed, but the bag must be put right before it can be used again.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Container",
-          "category": "container",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Star Anise",
-          "description": "",
-          "carried": 3,
-          "stored": 1,
-          "typeLabel": "Loot",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Draconic Amulet of Greed",
-          "description": "<p>The damage you deal with your breath is increased by 1dx where x is your gp/1000.</p><p><strong>Curse</strong></p><p>This amulet is cursed and equipping it extends the curse to you. As long as you remain cursed, you are unwilling to part with the amulet, keeping it on your person at all times and refusing to take it off for more than a few minutes.</p><p>While cursed, you will become increasingly greedy and megalomaniacal, refusing to heed the advice of others, lashing out at the slightest perceived insult, and hording your valuables and refusing to spend any unless absolutely necessary.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "equipment",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Ioun Stone, Language Knowledge",
-          "description": "<div><p>An <i>Ioun stone</i> is named after Ioun, a god of knowledge and prophecy revered on some worlds. Many types of <i>Ioun stone</i> exist, each type a distinct combination of shape and color.</p><p>When you use an action to toss one of these stones into the air, the stone orbits your head at a distance of 1d3 feet and confers a benefit to you. Thereafter, another creature must use an action to grasp or net the stone to separate it from you, either by making a successful attack roll against AC 24 or a successful DC 24 Dexterity (<span>Acrobatics</span>) check. You can use an action to seize and stow the stone, ending its effect.</p><p>A stone has AC 24, 10 hit points, and resistance to all damage. It is considered to be an object that is being worn while it orbits your head.</p><p>You are fluent in one additional language while this pulsating bit of red jeweled crystal orbits your head. The DM chooses the language bestowed by the stone.</p></div>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "equipment",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Lavender",
-          "description": "",
-          "carried": 16,
-          "stored": 6,
-          "typeLabel": "Spice",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Eucalyptus",
-          "description": "",
-          "carried": 13,
-          "stored": 4,
-          "typeLabel": "Spice",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Licorice Root",
-          "description": "",
-          "carried": 13,
-          "stored": 5,
-          "typeLabel": "Spice",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Vanilla",
-          "description": "",
-          "carried": 2,
-          "stored": 5,
-          "typeLabel": "Spice",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Vial of Blood Ozoze",
-          "description": "",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Loot",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Boots of Blinding Speed",
-          "description": "<p>While worn, your walking speed is increased by 30ft and you are <span>Blinded</span>.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Clothing",
-          "category": "equipment",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Torpor",
-          "description": "<div><p>A creature subjected to this poison must succeed on a <span>DC 15 Constitution saving throw</span> or become <span><span>Poisoned</span></span> for 4d6 hours. The <span><span>Poisoned</span></span> creature is <span><span>Incapacitated</span>.</span></p></div>",
-          "carried": 4,
-          "stored": 0,
-          "typeLabel": "Ingested (ingested)",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Bracers of Asmodeus",
-          "description": "<div><p>If you do not wear armor or use a shield while wearing these bracers, you have a +2 bonus to AC and your unarmed attacks deal an additional 1d4 fire damage.</p><p>Additionally, you activate the bracers to cast the <strong>Command</strong> spell (save DC 18) at 1st level. A Counterspell attempting to interrupt a Command spell cast this way, treats this spell as if it was cast at 6th level. Once this property is used, it can't be used again until you finish a long rest.</p><p><span><strong>Curse</strong></span></p><p>While attuned to the bracers, you become obsessed with plotting, scheming, and manipulation. You always barter for better deals, often using secrets or leveraging other offers in the process. If you ever decline an opportunity to better yourself financially at another's expense, you immediately take <span><span>3d10</span> necrotic</span> damage. Only the <span>Remove Curse</span> spell allows you to end attunement to this item.</p></div>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Clothing",
-          "category": "equipment",
-          "requiresAttunement": true
-        },
-        {
-          "name": "Activated: Sending - 3rd",
-          "description": "<div><p>You send a short message of twenty-five words or less to a creature with which you are familiar. The creature hears the message in its mind, recognizes you as the sender if it knows you, and can answer in a like manner immediately. The spell enables creatures with Intelligence scores of at least 1 to understand the meaning of your message.</p><p>You can send the message across any distance and even to other planes of existence, but if the target is on a different plane than you, there is a 5 percent chance that the message doesn't arrive.</p></div>",
-          "carried": 3,
-          "stored": 0,
-          "typeLabel": "Spell Gem",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Leaden Fist",
-          "description": "<p><em>Requires attunement by a monk</em></p><p>These heavy handwraps are adorned with large granite prayer beads, each engraved with writing in ancient Terran. </p><p>You can use your action and bonus action on your turn and expend 2 ki points to make a single, powerful unarmed strike that always deals bludgeoning damage. When calculating damage for this attack, instead of rolling a single Martial Arts die, roll a number of Martial Arts dice equal to your monk level.</p><p>If this attack reduces a creature to 0 hit points, you regain 1 ki point.</p>",
+          "name": "Bite",
+          "description": "<p>Melee Weapon Attack:+4 to hit,, 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage.</p>",
           "carried": 1,
           "stored": 0,
           "typeLabel": "Natural",
           "category": "weapon",
-          "requiresAttunement": true
-        },
-        {
-          "name": "Activated: Shield - 1st",
-          "description": "<div><p>An invisible barrier of magical force appears and protects you. Until the start of your next turn, you have a +5 bonus to AC, including against the triggering attack, and you take no damage from  magic missile.</p><div></div></div>",
-          "carried": 2,
-          "stored": 0,
-          "typeLabel": "Spell Gem",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Activated: Borrowed Knowledge - 2nd",
-          "description": "<div><p>You draw on knowledge from spirits of the past. Choose one skill in which you lack proficiency. For the spell's duration, you have proficiency in the chosen skill. The spell ends early if you cast it again.</p></div>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Spell Gem",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Purple Worm Poison",
-          "description": "<div><p>The name of this poison has been made up by alchemists to make it seem like it's more difficult to obtain than it really is.</p><p>A creature subjected to this poison must make a <span>DC 19 Constitution saving throw</span>, taking <span><span>12d6</span> poison</span> damage on a failed save, or half as much damage on a successful one.</p></div>",
-          "carried": 6,
-          "stored": 0,
-          "typeLabel": "Injury (injury)",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Broth of Needful Fortitude",
-          "description": "<div><p>Favored by intelligent undead, this rich stock is brewed from the flesh and bones of humanoids and typically kept sealed in an earthenware jar. When you consume this broth, you can reduce your <span>Exhaustion</span> level by up to 2, and you have advantage on Constitution saving throws against disease, poison, and environmental effects for 8 hours. If you are undead, you also regain 3d6 hit points.</p></div>",
-          "carried": 5,
-          "stored": 0,
-          "typeLabel": "Potion",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Activated: Greater Restoration - 9th",
-          "description": "<p>You imbue a creature you touch with positive energy to undo a debilitating effect. You can reduce the target's exhaustion level by one, or end one of the following effects on the target:</p><p>One effect that <span>Charmed</span> or <span>Petrified</span> the target</p><p>One curse, including the target's attunement to a cursed magic item</p><p>Any reduction to one of the target's ability scores</p><p>One effect reducing the target's hit point maximum</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Spell Gem",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Little Finger of Dam'ghur",
-          "description": "<div><p>As an action, you can point the wand at any number of undead creatures of your choice within 30 feet., commanding them to return to death. Each targeted creature of Challenge Rating 1 or less must succed <span>DC 15 Charisma</span> saving throw or be reduced to 0 hit points.</p><p>The wand has 10 charges. It regains 1d6 expended charges when you finish a long rest. While holding the wand, you can use an action to expend some of its charges to cast one of the following spells from it: <strong>False Life</strong> (2 charges per spell level), <strong>Gentle Repose</strong> (2 charges), <strong>Speak with Dead</strong> (3 charges).</p></div>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Wand",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Cardamom",
-          "description": "",
-          "carried": 13,
-          "stored": 0,
-          "typeLabel": "Spice",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Chocolate",
-          "description": "<p>Chocolate comes in many shapes, sizes, and tastes. It is a staple sweet primarily made from cocoa beans, sugar, and milk. A major ingredient used in many desserts such as pudding, cakes, and candy. It can be in a solid form like a candy bar or in a liquid form like hot chocolate, to fit various needs and tastes.</p>",
-          "carried": 477,
-          "stored": 0,
-          "typeLabel": "Food (meal)",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Bugman’s Ale",
-          "description": "<blockquote><p>This special brew was originally created by the legendary dwarven brewmaster Joseph Bugman, and he shared its recipe only with his most trusted apprentices.</p></blockquote><p>When you drink this ale, you need to make a DC 30 Constitution saving throw. On a failed save, you become immune to the <span>Frightened</span> condition for 8 hours.</p>",
-          "carried": 2,
-          "stored": 0,
-          "typeLabel": "Food",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Martyr's Locket",
-          "description": "<p>A Martyr's Locket is an unassuming and unadorned gold pendant, deliberately plain and with a blank canvas inside. Blessed by the divine light of Mount Celestia, they are offered by the angelic hosts of Heaven to those seeking to perform acts of true empathy - often given freely to poor sinners looking for penance.</p><p>The belief that the truest measure of a soul is not in avoiding hardship, but in the willingness to bear the burdens of others, is a belief not just common amongst the denizens of Heaven but also shared by their mortal followers. As such, many monasteries across the realms which are dedicated to lawful good deities or principles, welcome donations of used lockets and display them in quiet galleries where each captured portrait of a moment of sacrifice serves as a silent lesson in courage and compassion for all to witness. Novitiates spend hours in silent contemplation before them, learning not only from dusty tomes, but from the faces of ordinary people captured in their single greatest moment.</p><p><strong>Moment of Martyrdom.</strong> When another creature you can see becomes affected by a curse (or an effect that can be ended or removed via the Remove Curse spell), you can activate the locket (no action required) to take the curse upon yourself instead. This ability cannot be used if the other creature isn't willing or if you are immune to any the curse's effects.</p><p>When the item is activated this way, the locket becomes a nonmagical gold locket with a painted portrait inside (DMG, p134), depicting you in the moment you took the curse upon yourself.</p>",
-          "carried": 8,
-          "stored": 0,
-          "typeLabel": "Exotic Currency",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Silver Tears",
-          "description": "<blockquote><p>In the depths of Mestopheles' dungeons on Cania, the 8th layer of Hell, pain devils extract this silvery powder through the torture of captured celestials. Devils bound for the warfronts of Avernus take flasks and snuff boxes of the stuff to fortify themselves against exposure to the raw chaos of demons. </p></blockquote><p>When you consume this substance as an action, you have advantage on saving throws against any effect from a demonic source for 8 hours.</p>",
-          "carried": 2,
-          "stored": 0,
-          "typeLabel": "Potion",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Aloe Vera",
-          "description": "",
-          "carried": 8,
-          "stored": 0,
-          "typeLabel": "Spice",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Mustard Seeds",
-          "description": "",
-          "carried": 7,
-          "stored": 0,
-          "typeLabel": "Spice",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Rhubarb",
-          "description": "",
-          "carried": 11,
-          "stored": 6,
-          "typeLabel": "Spice",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Yarrow",
-          "description": "",
-          "carried": 5,
-          "stored": 0,
-          "typeLabel": "Spice",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Waterskin",
-          "description": "<p>A leather hide sewn into an enclosed skin which can contain up to 4 pints of liquid. It weighs 5 pounds when full; a pint of water is approximately 1 pound.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Food",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Elixir of Corruption",
-          "description": "<p>This elixir looks, smells, and tastes like a Potion of Heroism; however, it is actually a poisonous elixir masked by illusion magic. An identify spell reveals its true nature.</p><p>If you drink it, you must succeed on a <span>DC 15 Constitution</span> saving throw or be corrupted by the diabolical power within the elixir for 1 week. While corrupted, you lose immunity to diseases, poison damage, and the <span>Poisoned</span> condition. If you aren't normally immune to poison damage, you instead have vulnerability to poison damage while corrupted. The corruption can be removed with Greater Restoration or similar magic.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Potion",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Pike",
-          "description": "<p>A sturdy blade mounted upon the end of a long metal haft. Designed as a defensive weapon with considerable reach to both fend off and menace foes.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Martial Melee",
-          "category": "weapon",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Guardian Scale of Transmutation",
-          "description": "<p>A creature can only have one Guardian Scale equipped at any given time.</p><p>While you have this scale equipped, you can cast Guardian of Nature (1/day) and Thorn Whip.</p><p>The ancient magic of this scale alters these spells. They require no concentration or components, can be cast while raging and have a flat spell save DC of 12 and a flat spell attack bonus of 4.</p><p>Additionally, the cantrip this item grants has a casting time of 1 bonus action.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "equipment",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Torch",
-          "description": "<div><p>A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.</p></div>",
-          "carried": 2,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Wyvern Poison",
-          "description": "<div><p>A creature subjected to this poison must make a <span>DC 15 Constitution saving throw</span>, taking <span><span>7d6</span> poison</span> on a failed save, or half as much damage on a successful one.</p></div>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Injury (injury)",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Rations",
-          "description": "<p>Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.</p>",
-          "carried": 98,
-          "stored": 0,
-          "typeLabel": "Food",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Green face Mask",
-          "description": "<p>Plex's homemade Face cream (do not ask whats in it, you do not want to know) (smells like paint)</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Loot",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Flask of Holy Water",
-          "description": "<p>As an action, you can splash the contents of this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact. In either case, make a ranged Attack against a target creature, treating the holy water as an Improvised Weapon. If the target is a fiend or Undead, it takes 2d6 radiant damage. A Cleric or Paladin may create holy water by performing a Special ritual. The ritual takes 1 hour to perform, uses 25 gp worth of powdered silver, and requires the caster to expend a 1st-level spell slot.</p>",
-          "carried": 10,
-          "stored": 0,
-          "typeLabel": "Potion",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Potion of Fire Resistance",
-          "description": "<p><em>The potion is a plain indescriminate color and smells slightly foul.</em></p><p>When you drink this potion, you gain resistance to Fire type damage for 1 hour.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Potion",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Potion of Heroism",
-          "description": "<p><em>This blue potion bubbles and steams as if boiling.</em></p><p>When you drink this potion you gain 10 temporary hit points. Additionally you are under the effect of the Bless spell for 1 hour (no concentration required).</p>",
-          "carried": 4,
-          "stored": 0,
-          "typeLabel": "Potion",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Potion of Necrotic Resistance",
-          "description": "<p><em>The potion is a plain indescriminate color and smells slightly foul.</em></p><p>When you drink this potion, you gain resistance to Necrotic type damage for 1 hour.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Potion",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Abjurer's Bangle (30)",
-          "description": "<div><p>You can clasp or remove this metal bracelet around the wrist or ankle of yourself or a willing creature within your reach using an action, unless that creature already has an Abjurer's Bangle equipped. The bangle emits a ward of abjuration magic from it that has 30 charges. A creature wearing the bangle can use its reaction when it takes damage to speak the bangle's command word and expend any number of charges to gain temporary hit points equal to the number of charges spent. Upon consuming the last charge, the bangle becomes a nonmagical bracelet.</p></div>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Universal Solvent",
-          "description": "<p>This tube holds milky liquid with a strong alcohol smell. You can use an action to pour the contents of the tube onto a surface within reach. The liquid instantly dissolves up to 1 square foot of adhesive it touches, including Sovereign Glue.</p>",
-          "carried": 3,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Mantle of Vengeance",
-          "description": "<p>While wearing this red silk cloak, you can retalliate against any who dare to spill your blood.</p><p>As a reaction, which you take when a creature hits you with a melee attack, you can make a melee attack against your attacker. You make this attack with advantage if you are bloodied. Once you've used this feature, you cannot use it again until you finish a short or long rest.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "equipment",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Potion of Supreme Healing",
-          "description": "<div><p><em>The potion's red liquid glimmers when agitated.</em></p><p>You regain 10d4 + 20 hit points when you drink this potion. </p></div>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Potion",
-          "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Continual Flame Gem",
-          "description": "<p>This magical gem can be activated or deactivated using an action. While activated, it shines like a lit torch, providing bright light in a 20-foot radius and dim light for an additional 20 feet.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Trinket",
-          "category": "equipment",
           "requiresAttunement": false
         },
         {
           "name": "Saffron",
           "description": "",
-          "carried": 2,
+          "carried": 0,
           "stored": 1,
           "typeLabel": "Spice",
           "category": "loot",
           "requiresAttunement": false
         },
         {
-          "name": "Sassafras",
+          "name": "Star Anise",
           "description": "",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Spice",
+          "carried": 0,
+          "stored": 1,
+          "typeLabel": "Loot",
           "category": "loot",
           "requiresAttunement": false
         },
         {
-          "name": "Wasabi",
+          "name": "Ale",
           "description": "",
-          "carried": 3,
-          "stored": 3,
-          "typeLabel": "Spice",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Potion of Water Breathing",
-          "description": "<p><em>Its cloudy green fluid smells of the sea and has a jellyfish-like bubble floating in it.</em></p>\n<p>You can breathe underwater for 1 hour after drinking this potion. </p>\n<p> </p>",
-          "carried": 3,
-          "stored": 0,
-          "typeLabel": "Potion",
+          "carried": 0,
+          "stored": 1,
+          "typeLabel": "Food",
           "category": "consumable",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Big bag of Gold",
-          "description": "<p><span>A shiny treasure of gold and coins!</span></p>",
-          "carried": 2,
-          "stored": 0,
-          "typeLabel": "Treasure",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Pristine Taldor Dress",
-          "description": "<p>Set of clothes designed specifically to be expensive and show it.</p>",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Clothing",
-          "category": "equipment",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Ginger",
-          "description": "<p>Ginger, is widely used as a spice and folk medicine. It is provided as tea for those who have weak stomachs to combat nausea, among other things.</p>",
-          "carried": 1,
-          "stored": 2,
-          "typeLabel": "Spice",
-          "category": "loot",
-          "requiresAttunement": false
-        },
-        {
-          "name": "Ginko Leaves",
-          "description": "",
-          "carried": 1,
-          "stored": 0,
-          "typeLabel": "Spice",
-          "category": "loot",
           "requiresAttunement": false
         },
         {
@@ -9495,11 +8580,74 @@
           "requiresAttunement": false
         },
         {
+          "name": "Licorice Root",
+          "description": "",
+          "carried": 0,
+          "stored": 5,
+          "typeLabel": "Spice",
+          "category": "loot",
+          "requiresAttunement": false
+        },
+        {
+          "name": "Vanilla",
+          "description": "",
+          "carried": 0,
+          "stored": 5,
+          "typeLabel": "Spice",
+          "category": "loot",
+          "requiresAttunement": false
+        },
+        {
+          "name": "Eucalyptus",
+          "description": "",
+          "carried": 0,
+          "stored": 4,
+          "typeLabel": "Spice",
+          "category": "loot",
+          "requiresAttunement": false
+        },
+        {
+          "name": "Rhubarb",
+          "description": "",
+          "carried": 0,
+          "stored": 6,
+          "typeLabel": "Spice",
+          "category": "loot",
+          "requiresAttunement": false
+        },
+        {
+          "name": "Lavender",
+          "description": "",
+          "carried": 0,
+          "stored": 6,
+          "typeLabel": "Spice",
+          "category": "loot",
+          "requiresAttunement": false
+        },
+        {
           "name": "Chili Pepper",
           "description": "<p>Harvested usually in most warm climates, it is used mainly as a spice in cuisines to add some \"warmth\" to the dish.</p>",
           "carried": 0,
           "stored": 5,
           "typeLabel": "Spice (spice)",
+          "category": "loot",
+          "requiresAttunement": false
+        },
+        {
+          "name": "Ginger",
+          "description": "<p>Ginger, is widely used as a spice and folk medicine. It is provided as tea for those who have weak stomachs to combat nausea, among other things.</p>",
+          "carried": 0,
+          "stored": 2,
+          "typeLabel": "Spice",
+          "category": "loot",
+          "requiresAttunement": false
+        },
+        {
+          "name": "Wasabi",
+          "description": "",
+          "carried": 0,
+          "stored": 3,
+          "typeLabel": "Spice",
           "category": "loot",
           "requiresAttunement": false
         },
@@ -10827,6 +9975,16 @@
           "name": "144",
           "index": 136,
           "htmlContent": "<h3>Crouching Plex, Hidden Shalkoc. Our minds and bellies, now restocked.</h3><p>Everything is fine, we tucked Shalkoc into bed with Ivernia and his overgrown green lair mountain is going to have him hatching back to life for the next weeks. Ah! Fearghas has returned and he does NOT look happy to find out Shalkoc died by snu-snu! Aw wa wa wa wa wa~~! <em>(Naami, make the sound effect)</em></p><p>With Plex now also dead <em>(presumably, he's been missing since Fearghas returned)</em> it seems that Kyrin talked to Twiggen and relayed some of the bad vampire news. They exchange news, barbs <s>and phonenumbers</s> and Kyrin hands over a Sending spellgem. Lucien seems like a creepy guy that Twiggen shall stay away from. Our halfling swears to protect the Twig. She mentions that the most powerful person is the keeper of everyone's secrets, and I must insist to meet with this secret keeper! Sounds excitingly strong! The 20th of Tertius will be the next meeting with Lucius <s>Malfoy</s>.</p><p>On an unrelated note, I think I figured out that the Giant Size potions also made <strong>Shock and Awe</strong> larger as a side-effect. </p><p>We decide of one week down-time to let Shalkoc return in peace.<br>Meanwhile…</p><p>Shalkoc being eggified leaves Ivernia to do hunting in his bog of frontyard. Seriously, when he wakes up and even if he uses a baby-face, I will make him fix that \"garden\". He's a proud home-owner of this municipality and his lawn reflects poorly upon our community.</p><p>Kyrin goes on a investigation mission to learn how to investigate. Poetic. She buys the most expensive diamond-less glasses I've ever seen for 9000g. Detective Glasses, truly magnifique!</p><p>Naami are getting lessons from Fearghas in how to do real math. Magic, sorry. She squeaks, remembering her University days flashing past as the evil, evil dwarf cackles in how much fun they shall have reading books.</p><p>Fearghas tortures Naami with knowledge-infusions by reading books while studying for himself on the side to learn some useful spells.</p><p>Aviana jumps with a zeppelin and learns how to take off with airship vehicles. (<em>Mister Bomberino seems to be oogling a lil' bit too much but I am learning how to fly this machine, I'll simply deduct it from the payment.) </em>Landing? What do you mean landing? It's just like jumping right? Land with a loud thunderblast?</p><p>Emilio goes on the photo shoot and garners so much attention that he earns a favor from Jill due to his outstanding performance in fashion apparel.</p><p>Plex sets out to befriend Telvia Brightfeather, the celestial we met in Nirvana, and he wants to show her the Feywild as he promised. He misses and ends up in Elysium. Picks a mushroom and heads over to Nirvana, picks up the birdgirl and takes her to Shadowfell. Misses and hits Material plane in Fearghas classroom and bullies Naami for drawing funny circles. Fearghas was very welcoming to new students. Odd.</p><p>Telvia witnesses the color-drained Feywild and hopes dearly. That whoever did this. Will regret their actions. Plex then takes her back to Nirvana, sleeps there leaving a body and Planetrots back to Promise but misses and almost dies. Very inspiring!</p><p>During the week, Plex's curse brings forth an illusory nightmare every dreamtime. <em>(No need to read them all out loud.)</em> They are:</p><ol><li><p><span><em>Day 1: I dreamt i befriended a giant butterfly and it flew around me.</em></span></p></li><li><p><span><em>Day2: I dreamt we declared war on the nation we are in.</em></span></p></li><li><p><span><em>Day3: I dreamt that the floor was a portal to the void and my friend kept popping upp their head like a seal giving me presents.</em></span></p></li><li><p><span><em>Day4: I dreamt that shalkoc was so incredibly good at cooking that the kitchen appliances fell in love with him.</em></span></p></li><li><p><span><em>Day 5:Aviana had a screaming contest vs a sentient bagpipe.</em></span></p></li><li><p><span><em>Day 6: I dreamt that goats had become sentient and where performing a sacrificial ritual in fearghas bed to summon \"The Goat\".</em></span></p></li><li><p><span><em>Day 7: I dreamt that an invasive species of caterpillar was covering the entire area in fine silk webs.</em></span></p></li></ol><p>On the eight day, we talk about slavery and ate some delicious pancakes. And Shalkoc came back! We are all… kind of happy.<br>I love this moment.</p><p></p><p><em><span>Note to self, the Amulet of Appearance makes OTHERS suffer instead and not grant immunity. Use with CAUTION!</span></em></p>"
+        },
+        {
+          "name": "145",
+          "index": 137,
+          "htmlContent": "<p>Check Naami's notes</p>"
+        },
+        {
+          "name": "146",
+          "index": 138,
+          "htmlContent": "<h2>The machines rise to fight, Plex's mind shines bright. Emilio's endurance in the dark of light.</h2><p>Mechanus is a scary place, it seems these Juggernauts explodes when they get close to the end. Neat, saves us the effort. Aviana extracts the head of a warforged and checks inside, there's something shiny in there so she takes it.</p><p>Plex knocks on a door, it's pretty loud. Shalkoc tries to hide, but his quick wit prevents him from being unnoticed. We open a door slowly…</p><p>Anyways, so Fearghas started blasting! But alas, too late, the heartless Warforged minion slammed the big red button, sending an alarm. What did it do? We don't know yet. Aviana asks the man some calm questions and when he get's excited about being choked by a big, strong lady so she then brings the man to the Elemental Plane of Earth. As you do.</p><p>Shalkocs new body is confusing him a lot, having him fly into searchlights and a large canon. Eh, he'll be fine. In a very Shalkoc fashion, he mentions there's a golem in there being purpely-zappeli-zapped.</p><p>Kyrin stabs a machine with her Ice Dagger. The machine seems pretty chill about it.</p><p>Did Mechanus want her back? Did the Earth plane spat her out for touching boulders inappropriately? Regardless, Aviana comes back with the beeper-bot in hand and it blow it's load from being gripped to hard and the explosion covers Fearghas in sweltering flames. The robot explodes it's fists all over us! There's also a flying mega robot coming at high velocity towards us from 1000ft below. Plex throws a waterbucket and another bot down and it all explodes.</p><p>Shalkoc the Investigator finds out that a blue crystal powers the Lightning-Infusing machine and treadbelts. But the crystal is now gone, so it's all safe now! Thank you, Investigator Tiny-loc.</p><p>Emilio does a jump and sneaks into the assembly line, finger's blazing blasts. He witnesses the green dragonling biting sleeping robots to little avail. He also wanders aimlessly about and enters the deadly mega-lightning-disaster room (Currently unpowered).</p><p>We all bust in to save Tiny-loc <em>(and Plex who's about to be sucked through a tiny hole)</em> but the army of machines engages us! The fight is massive, even Kara Stormwind is scared! (Emilio, which reference?)<br>Fearghas tosses a frostbomb into the assembly room, aggroing everything. Emilio gets attacked as they all believe it was his doing and pushes his off the bridge, but not before Aviana also hops down in tandem.</p><p>The power crystal is seemingly in a facility below us, which is our goal here. Fearghas is getting grumpy and talks about getting elemental slaves again instead of working ourselves.</p><p>As Aviana and Emilio falls, the void-boy teleports up and farms aura, explaining how he has already won and the robots just don't know it yet.<br>Aviana is slow-falled and tumbles while readying her rope to Lasso-grapple back up.<br>Kyrin, Naami and Fearghas gets blasted by the Exhaustion canon of the big bot.<br>Plex… I don't know, he plans something as he's choking himself.</p><p>Will we survive? Will they overcome the exhaustion?<br>Find out next time in,<br>PromiseBalls Z!</p>"
         }
       ]
     },
@@ -11395,6 +10553,16 @@
           "name": "145 - One hungry blob and giant bot, we strive to reach new heights of plot",
           "index": 110,
           "htmlContent": "<p><strong>Thursday, 6th of Secundus, 1498</strong></p><p><strong>10:00</strong></p><p><em>Domi is away so Snar has Shalkoc control Aviana Ratatouille-style</em>.</p><p>Shalkoc rolls to know how many days it will take for him to grow to Small size. Natural 1. My man.</p><p>The two small dragons, green and white, eat us out of house and home. Shalkoc has eaten at least three times his bodyweight like a hawk in a neighbourhood full of chickens. Diagnosis: FAT. We talk about how the island has been falling, and I suggest going to <strong>Mechanus</strong> for inspiration. Plex leaves to search for a signal with his fork. Fearghas points out we will need to make an appointment to be let into Axis. He casts Sending to <strong>Kess</strong> asking for help and receives a very short reply which makes him very mad. Then a minute later he receives another message apologising and promising to get back to him.</p><p>Fearghas grumbles he hates Mechanus. Plex suggests going to the <strong>Slann</strong> for help, they make things fly. I'd rather not. Fearghas says as a last resort maybe.</p><p>\"I don't know why so many people in existence feel the need to be so asinine.\" - Fearghas</p><p>Fearghas receives another message from Kess about half an hour later; she made an appointment with Master Kazzim and we are to go to <strong>Gate C3H8 at 18:00</strong> exactly. Fearghas does not want to risk Plex using <strong>Planetrotting</strong> and getting lost, so he grumbles he will cast <strong>Plane Shift</strong> himself. Fearghas advises buying more food for the dragons. Plex says he hid emergency food in the library. I tell him off, and Fearghas snaps at him to remove the food. Plex says he can't, he doesn't know how to get to the tower. We understand he means the tower in Jotunheim. <s>Goblins operate on squirrel logic</s>.</p><p>Fearghas crashes out and chases Plex for a good five minutes as he <strong>Fey Steps</strong> away, shouting at him. Emilio says Fearghas' anger medicine is in the second cupboard to the left, it is ale and honey cookies.</p><p>The DM grumbles to Snar for not paying for Ivernia's food. He calls it \"life subscription\" and tries to talk his way out of his bills. It does not work great, but nice try.</p><p>Kyrin teases Shalkoc about \"riding people\" and that's how he died in the first place. We lose our shit. DM says the ego of a dragon does not care about size. Kyrin retorts size always matters. Shalkoc pilots Aviana to the markets to buy all the food that is for sale. Fearghas is grumblingly brewing potions.</p><p>Turns out Shalkoc knows Ratatouille BY HEART and is super proficient in Harpy handling. He also goes to the market to buy ALL the spices. Plex is checking his piggy bank. I patiently explain to Shalkoc we are going to Mechanus to try to avoid resorting to slavery. When he nods in understanding, I give him a cookie. While steering Aviana, Shalkoc cooks huge T-bone steaks for Aviana and Emilio, generously spiced with chili pepper. I get a lovely 5-colour salad with eucalyptus and absolutely no meat. Shalkoc makes a huge steak of smoked fish for himself, ignoring a couple burnt feathers on Aviana while she was preparing it. Fearghas gets a generous mince pie with liquorice root. Plex receives a eucalyptus lava pie with fruit and… ear?! Kyrin gets a hearty soup with ginko leaves.</p><p>Lil' flashback to the downtime week when Emilio returned to the cabin while in a dress… and was spotted by <strong>Aradeia</strong>. She recognises him, but Araphia does not… so Aradeia goes up to him. \"Very brave choice,\" she comments. Emilio grumbles it's a long story. She replies she's got all the time in the world. Emilio begins to explain he was dragged into a contract he couldn't read. \"I couldn't read your proposal either,\" the Siren replies. \"WHAT\" Emilio says and stammers. Aradeia tells about the necklace Emilio gave her, and asks why he is so confused. Emilio explains that does not necessarily constitute a proposal.</p><p>\"So you're telling me… all of this… meant nothing to you?\" She cries. He is backpedaling with enough force to propel the island, humans are slow in courting, you must understand. Aradeia says he is not slow, or she would have eaten him. Not a great idea, the warlock argues, pointing at his arms. She shrugs, we all have weird bits and pieces here and there. He blinks and explains <strong>Void</strong> corruption is a thing. She does not see the issue, besides she hasn't tried nibbling on him. But his intention to propose was so strong, it came through with a present, that's so sweet!</p><p>But back to the matter at hand: why is he in a dress? Emilio explains, he was the only human present at the photoshoot so he was stuffed into a dress. Aradeia comments he doesn't look coerced, and if it wasn't him… she'd be jealous. \"Quick, hide!\" She says as a 30-second hourglass pops up. Emilio fucks off to the Astral Plane with the <strong>Robe of Stars</strong>. He finds himself floating in nothing; it is peaceful and quiet. But there is a creature next to him. He sits cross-legged, though there is no gravity here, and asks:</p><p>\"What are you?\"</p><p>It's a bit bigger than the palm of a hand and seems to like Emilio. He holds out his hand and the creature floats over, touches his hand, and starts to engulf it. Doesn't hurt but Emilio can't see half his hand anymore… even though the creature is translucent. He pulls out his hand and it's unscathed, and takes out some meat to feed the creature. It chomps down on it… but doesn't look like its favourite food. It goes for Emilio's backpack and squelches into it. Two big eyes stare from inside the backpack, and <strong>none of the items stored inside are visible</strong>.</p><p>Emilio reaches into his bag and the moment he thinks of the waterskin, it <strong>appears</strong> inside the little slime. That is when he decides the little guy is coming with him. But then a wild magic surge triggers and Emilio's dress teleports 60 feet away, without him. That's one way of taking it off, huh. Naked Void boy uses <strong>Eldritch Blast</strong> like a fishing rod to get his stuff back in zero gravity. He grabs his things and puts the dress back on, with the Robe of Stars draped across his shoulders.</p><p>Emilio decides it's time to return, and goes back to the <strong>Material Plane</strong>. He appears exactly between the two Sirens who are in the middle of arguing with each other on the shore of the lake. Aradeia's eyes widen in an \"oh no\" manner. Araphia grabs Emilio's hand and he wriggles away. She questions Emilio, not realising who he is. Void boy is sweating bullets and he is wildly looking about for Plex who is running by with bedsheets. Emilio freezes, brain throwing errors, and he turns around to say no, he is not visiting Emilio, he is in fact Emilio.</p><p>Araphia is a fish out of water, stutters \"Fuck off\" and dives. Aradeia grabs Emilio before he can make a run for it and says \"Just because she tells you to run, you don't have to do that, it's better if you don't. But you're going to have some explaining to do.\" Emilio stammers he wants out of this dress and back into his pants. Aradeia asks if he is <strong>keeping</strong> the dress afterwards…? Emilio stares and explains the dress isn't his, he can't keep it. The Siren asks if he can buy her this dress. He can buy her A dress, but this one is borrowed. \"Borrowed for how long? From whom? I'll go and have a chat with them. What's the owner's name? If I call his name loud enough we can have a talk.\"</p><p>Emilio hesitates for about 0.5 second before saying the owner's name. <s>Not my circus not my monkeys</s>. He trusts Aradeia to be persuasive. \"Oh, I love a man who believes in me,\" she sighs. He struggles out of the lake muttering he needs to change and dashes to the cabin. I was checking on Kyrin who seems to be feeling nauseous again, and just then Emilio crashes in. I ask if he was at the lake. He says yes and I theorise Kyrin has a Siren-sense awakening. Next to Emilio, another door opens to admit Plex, carrying the <strong>Instant Door</strong>.</p><p>Emilio is in his room with speed just inferior to teleportation. Plex asks if he stole the dress. The warlock says no, Aviana paid for it, he lied to the Siren. (DM prompts him for Deception, nat 20.) Fearghas crashes out at Plex for making more doors and demonstrates how to open an unlocked door. Plex grumbles and re-walls the door. Emilio returns wearing pants. We learn the dress was not to the Sirens' taste and Shalkoc communicates \"What did you do wrong again?\"</p><p>The warlock is offended.</p><p>Emilio shows off the little purple slime. It makes his backpack lighter! I have no clue what it is, and neither does Emilio, he just likes it. Fearghas patiently <s>reads the item text</s> explains to us that it's an <strong>Astral Hoardling</strong>.</p><p>We've all eaten a good meal, checked our items and attunements, paid bills, given headpats to our pets, and gone to the bathroom. Time comes to head to the Locus and Fearghas casts <s>Disintegrate to teleport Plex to the afterlife</s> Plane Shift to transport us all to Mechanus! Emilio groans as the realm effect <strong>Clockwork Precision</strong> takes hold. On the landing platform of Gate C3H8 awaits a Guardian Golem. It's <strong>XM-7</strong>! We are prompted for our full names and business. <s>The Pebblepedia comes in clutch again</s>.</p><p>We follow XM-7 alongside the bronze wall bearing all the laws of Mechanus. One place in the wall is being repaired and… we see it continues below the floor, down to another walkway. Plex and me have a look at the laws in passing but Fearghas takes a moment to read. Kyrin asks XM-7 if any laws have changed since we last were here. The Golem replies no laws have changed, but over 300 laws have been added. We wonder what in the world could have caused these laws to be added. There is still no law allowing Plex to paint the walls on a whim. As XM-7 rattles out the new laws, one catches our attention; Entities, activities, or intentions relating to the <strong>Far Realm</strong> must be registered before entering. Emilio asks where to get registered for that, and is told to contact the Registration Office via Sending. But that would apply to his next visit, since we are already here.</p><p>Hmmmmmm.</p><p>\"Shut up and act normal,\" Kyrin advises. We decide to trust Master Kazzim to have made the necessary arrangements, and we get on the train to the <strong>Citadel of Resplendent Clockwork</strong>. We are led to Kazzim's workshop and XM-7 waits there as we knock at the door. Kess opens the door but… she looks and sounds different. Her eyes are the same, but she's replaced her mouth with machine parts.</p><p>She asks if we brought a pet. That's Shalkoc, he's smaller now… and green. I say it's best not to dwell on it too much and ask about a machine to keep Promise aloft. Kess is delighted we're coming around and using machines instead of life forms. Plex mutters \"You see now why I'm for the slave idea?\" Plex admits the island is flying with the life force or <strong>Air Elementals</strong>.</p><p>We begin explaining what we need; speed is not very important, we mostly need the island to stay aloft. Fearghas explains how the island is flying currently, and it goes way over our heads. Kess understands (with some disappointment) that we don't need massive engines, and just a power source. She knows of a power core that should last for about 2 years, and it's <strong>rechargeable</strong>. We ask how exactly to recharge it, and what is actually is. Kess' eyes light up and she begins explaining in a way that tells me absolutely nothing. Makes sense to Fearghas, he's nodding along.</p><p>Master Kazzim has offered to gift us the power core, if we can go retrieve it from the <strong>Warforged Factory</strong> it's been powering for 10 years. Emilio tiredly asks if anything happened in the factory. Kess admits there are suspicions of, ah, corrupted programming. The factory is endlessly producing corrupted Warforged, and if we removed the power core, well, we'd have a power core. Besides, the factory belongs to Master Kazzim-Aleph-1.</p><p>Well that helps.</p><p>Kess offers motor oil. Or… tea? Plex asks about the taste of it, but Kess doesn't have taste receptors. Doesn't need them. Plex grumbles, why doesn't HE get to play with his food? Kess reveals more and more Goblins are coming to live here. <strong>Lady Brigh</strong> seems to favour Goblins, their ingenuity is something to behold. They built the airships after all. Fearghas is not impressed.</p><p>We discuss <strong>Goblin engineering</strong>. I say I worry about the Goblins, they don't care enough for their own lives. Kess argues they don't have a reason to, their discoveries (and sacrifices) help the others progress. We have a tense conversation on the value of life and the contradiction of accepting death if you argue life is precious. I am getting really uncomfortable when Fearghas intervenes saying this is not why we're here.</p><p>I step back as Fearghas helps Shalkoc communicate his intentions to Kess, and they discuss engines. My heart is racing and I'm struggling to control my thoughts. Another conversation on life and death comes to mind. Clockwork. Undeath. Helping others. Sunlight at the bottom of the ocean.</p><p>I pull myself together as we board the airship and leave, with Kess' parting words \"Don't <strong>overload</strong> the power core!\" This is a lot like the Goblin airships… but greatly improved. We're inside a barge with only two tiny windows. And there is a double-bladed spike at the front. Huh. We fly over a pool of oil and waste, and the factory is built higher up on the gear, <strong>1000 feet</strong> above the waste heap below. Sirens blare as we approach and red lights flash, we hear cannon fire and the airship tilts sharply to one side. Another hit and the airship veers off-course. Emilio is at the window and sees we're about to crash into the cliff the factory is built upon. We can <strong>jump</strong> out to a small ledge… if we time it right.</p><p>Emilio communicates this to us, calm as a cucumber under pressure. Plex is not listening and only gets the cucumber part. Tiny Shalkoc is also hungry and the two green boys jump too early. Shalkoc doesn't mind because he can fly. Plex finds himself mid-air with a poor trajectory and casts <strong>Freedom of the Winds</strong> to fly back up. The rest of us land on the ledge, and the cannon turns towards us…</p><p>We take cover and stealth, poorly. Except Kyrin who still manages a 29 despite the realm effect, as she does. Emilio is spotted by the turret and hurries around the corner. I let Fearghas go before me, he is more sturdy than me. Plex runs ahead to a conveyor belt, he's hiding but Emilio can see him with <strong>Blood Sense</strong>. The conveyor belt is moving scraps of metal to a tiny chute, and a sound of automated hammering comes from behind it. Opposite the belt is a shut door. We've been spotted so… we've only got so much time.</p><p>Plex is trying to gauge whether he can block the scrap metal chute with an <strong>Immovable Object</strong>. He casts it at level 4 and the scrap metal begins to pile up. I beckon Shalkoc closer, ask him to watch over himself, and cast <strong>Death Ward</strong> on him. Fearghas asks Kyrin to check out the door. She sees a 3x3 pattern of numbers on the door (a number pad), the door has a handle but there is no keyhole. She puts her ear to the door and hears regular steps on the other side. 3 people, all stomping with the same clanking rhythm. She assumes Warforged. She tries finding clues to the password but… no luck.</p><p>Plex took a peek into the chute but came back with his eyebrows and part of his beard singed. Bad plan. Kyrin is scouting ahead and we follow her… we think. None of us can spot her. She comes to an edge and a sheer drop. The edge <strong>overhangs</strong> the drop slightly… She tiptoes forward and spots a conveyor belt coming from the neighbouring building. It carries heads, shoulders, knees of <strong>Warforged</strong>, still red-hot. The belt is moving slowly across the gap, and on the other side is another building which the conveyor belt moves into. Next to the conveyor belt is a walkway connecting the two buildings. She spots a massive rolling shutter door, and on the narrow platform in front of it are rails leading into the building through the gate, and below to an airship dock.</p><p>Kyrin establishes a link with <strong>Psychic Whispers</strong>, then climbs along the wall with the dexterity of a goat and a 33 on Acrobatics. A little jump down and she's got a much better view. Red searchlights cover the area, mounted on a glass half-dome. She sees a bit inside, looks like a control panel? There is someone inside, probably one of the three she heard earlier. There is an airship at the dock, and depowered Warforged standing in line, waiting to be shipped somewhere.</p><p>Aviana takes out a length of rope with great intent, and Shalkoc flies over to Kyrin carrying the rope, made much lighter by Plex. He wraps the rope around the walkway to be fastened while Aviana holds the other end. Plex goes first along the rope, then Emilio. I make my way onto the rope, and as I pass over the conveyor belt with the red-hot pieces of metal below… I can feel the heat and lose my balance. An invisible hand steadies me. Plex' telekinesis? I stammer \"thank you\" and scurry to safe ground.</p><p>Fearghas begins to make his way over, but also loses his balance. Just as he falls, Kyrin uses her <strong>Telekinetic Movement</strong> to float him over next to me. Aviana jumps over, of course, landing in the middle of everyone. Boom! Thunder damage. It's not too bad and Tiny Shalkoc's Death Ward doesn't trigger… yet. The alarm is still blaring but nothing is attacking us.</p><p>Fearghas takes a step towards the big gate, and stops dead before Emilio and Kyrin shout telepathic warnings at him. We sneak the other way, and Kyrin finds a door hanging ajar. She peeks through and sees an automaton and another door further in. The automaton turns towards her, and then past her and points to the door she is at. She hears footsteps approaching her! Kyrin yells at us telepathically to stay around the corner.</p><p>We roll initiative and Kyrin dashes around the corner to take cover and gets ready to attack. I take a step back and take the <strong>Dodge</strong> action. Aviana readies a <strong>Grapple</strong>. Plex squeezes into a space in front of me and casts <strong>Mage Hand</strong> just to have it out. Emilio ninja-runs behind Shalkoc. Fearghas drinks a <strong>Potion of Heroism</strong> and readies a <strong>Ray of Frost</strong>.</p><p>The door opens and all hell breaks loose! Aviana has been spotted as she is not hiding well. <s>The boobs are sticking out</s>. The Warforged moves around the corner and attacks Aviana with its Bladed Body! Then goes for a shield bash, and all our held actions trigger first. Kyrin shoots with the +2 bow, <strong>Sneak Attack</strong> damage! Aviana goes for the Grapple and gives the robit a squeeze. Fearghas fires off Ray of Frost. Only then does the robit get to shield bash our Harpy and misses. She is simply too fabulous. It attacks with a flail and hits once, then tries to jump backwards. Keyword tries. Aviana holds it in place.</p><p>Shalkoc is doing a cheerleader dance from the back lines. Kyrin steps forward and stabs with the Shard of True Ice. It would have been a crit, but the Warforged Juggernaut cannot be crit. It's still good damage, and she throws in a Psychic Blade but it misses. I cast <strong>Revelation Through Battle</strong> and find only an immunity to poison! I shout it out in the telepathic bond and then cast <strong>Hold Monster</strong>. It succeeds thanks to Borrowed Luck! Thank you Plex.</p><p>Another Warforged arrives and uses Inflict Distress on Kyrin and she makes the save, phew. The door next to Fearghas opens… and closes again. Whoever it was noped out. Plex bravely goes to cover our backs. Emilio begins with <strong>Vicious Mockery</strong> and calls the Warforged a clanker (hard R). It's very effective. Eldritch Blast times three but only one hits. Fearghas tries to open the door next to him but it's locked. Well… it's a metal door, and the robit behind it is metal too.</p><p>\"Fuck it,\" Fearghas says and runs the numbers in his head real quick. <strong>Lightning Bolt</strong>! It bounces down the corridor and hits three robits. The one I am holding auto-fails, another fails, and one succeeds. The Juggernaut drops to 0 HP and uses its reaction… <strong>Alchemical Failsafe</strong>. <s>Traumatic flashbacks from BG3</s>. It glows red, begins to tremble, and will explode at the beginning of its next turn!</p><p>Kyrin is hit with Inflict Distress again but saves. Then the Juggernaut explodes and Kyrin passes the save, takes no damage thanks to <strong>Evasion</strong>, but Aviana fails and takes full damage. It starts smelling like roasted chicken… oh no. Kyrin tells us the other Warforged locked the door.</p><p>We pause here to pick it up again next week. Stay warm and watch out for murder robits!</p>"
+        },
+        {
+          "name": "145 - summary",
+          "index": 111,
+          "htmlContent": "<h2>One hungry blob and giant bot, we strive to reach new heights of plot</h2><p>Shalkoc temporarily gains a new power, steering Aviana like he is a rat on a French chef's head.</p><p>Two small dragons, one white and one green, are eating us out of house and home. Shalkoc is like a hawk in a neighbourhood full of chickens, and I'm astonished he can still fly.</p><p>Fearghas makes arrangements to meet <strong>Master Kazzim</strong> in <strong>Mechanus</strong>, ignoring Plex' suggestion to go to the <strong>Slann</strong> instead. \"I don't know why so many people in existence feel the need to be so asinine,\" Fearghas grumbles. That is when Plex admits he hid food in the library of Fearghas' tower months ago, and we have to give him cookies and ale to keep him from murdering the Goblin and his squirrel logic.</p><p>Shalkoc tries to talk his way out of paying bills but the DM is onto him.</p><p>We have a delicious meal cooked by Aviana at the cost of a few burnt feathers. For dessert, a flashback of Emilio's adventures with the <strong>Sirens</strong>, and how he hid in the <strong>Astral Plane</strong> to not be seen wearing a dress. It went poorly but at least he made a friend, a <strong>purple slime</strong> who now lives in his backpack and thrives on snacks. Also Emilio's dress teleported away while he was in the Astral Plane and he had to use Eldritch Blast like a fishing rod.</p><p>After which there is a very awkward conversation with both Siren sisters. Emilio has to explain to Araphia that yes he is a Void boy in a dress. Aradeia wants this particular dress. And she is completely certain the warlock has <strong>proposed</strong> to her. He tries to explain it was not his intention but Aradeia is not interested in human customs, only in her Void boy. Emilio runs away to change into pants.</p><p>We all check our attunements, pay our bills, give headpats to our pets, and go to the bathroom before Fearghas teleports us to Mechanus. We meet with <strong>Guardian Golem XM-7</strong>, also known to us as Brobot, and witness new laws. Plex is still not allowed to paint buildings and Emilio might be here somewhat illegaly.</p><p>\"Shut up and act normal,\" says Kyrin.</p><p>We meet up with Master Kazzim's apprentice <strong>Kess</strong>. She looks different, having more chrome than last time. She also does not recognise Shalkoc, on account of him being <strong>tiny and green</strong> instead of big and... un-white. We talk about <strong>engines to make Promise fly</strong>, and by the gods does Kess have designs. We could zoom across the sky at speeds only Plex has ever reached, for the low low price of burning down all that lives below. Tempting.</p><p>After a conversation that goes over most of our heads, we decide we only need a power source that is not <strong>enslaved Air Elementals</strong>. Kess suggests we take the <strong>power core</strong> from the <strong>Warforged Factory</strong>. We think we'll be breaking about five hundred laws, but she explains the factory must be stopped anyway, the Warforged are <strong>suspected to have corrupted programming</strong> and besides, Master Kazzim owns the factory and agreed to this.</p><p>Well that helps.</p><p>We stay for a bit and talk about motor oil, Goblin engineering, and the value of mortal life. Normal conversations in Mechanus really. Fearghas metaphorically rescues me with literal grumbling and we board an airship to the factory.</p><p>Alarms are going off before we even land there, it wasn't us, it was like this when we found it. We begin to <strong>sneak in</strong>, which works great so long as Kyrin is doing it, but rapidly Aviana's unmissable cleavage gives us away and we have to fight! A large Warforged begins to beat us up as smaller ones hide behind closed doors. Shalkoc is doing a cheerleader dance from the back lines. Emilio is calling the Warforged <strong>clankers</strong> with a hard R, which makes them take damage. Fearghas casts a delicious Lightning Bolt which bounces off the walls.</p><p>We take down the big murderbot and it explodes, making a smell of roasted chicken around Aviana. The other robits have retreated and <strong>locked the doors</strong>, we are all feeling tired and decide to dedicate next week to kicking down said doors.</p>"
+        },
+        {
+          "name": "146 - Doors open and close as an excited beep echoes",
+          "index": 112,
+          "htmlContent": "<p><strong>Thursday, 6th of Secundus, 1498</strong></p><p><strong>13:53</strong></p><p>We begin with the DM in despair because Shalkoc somehow got Aviana to attune to 5 items and they are all wrong. How we did it is a mystery. Smile and wave, boys, smile and wave. Quickest solution turns out to be deleting Aviana and then summoning her back into existence.</p><p>The <strong>Juggernaut</strong> is destroyed and the smaller Warforged shut and lock the doors. Behind the door to the right, footsteps are hurrying away. We decide to check the control room first and try to turn off the alarm. The doors are locked with number pads and have no keyholes, so we ask Plex to make a door. We loot the exploded remains of the Juggernaut real quick, Aviana grabs the head with the brain chip and says it would make a great hat.</p><p>The <strong>Instant Door</strong> doesn't work on these walls. <s>Plex runs off to get his laundry</s>. We consider other ways into the factory: the conveyor belt feeding scrap metal into the furnace (but Plex blocked it), the assembly line carrying pieces of Warforged, an area we saw in passing while we jumped off the airship, and exhaust vents.</p><p>Fearghas grumbles we could just break down the door and then magic it back together. Aviana suggests casting <strong>Speak with Dead</strong> on the Juggernaut, just because they're machines doesn't mean they have no soul. I ask about using a divination spell to find the passcode.</p><p>Plex decides all of this is boring and casts <strong>Knock</strong> on the door to what we assume is the control room. A mechanism clicks, and bolts slide back into the wall. He steps away from the now-unlocked door and scrambles to hide again. Aviana pushes open the door to reveal a narrow corridor ending in another door. This one doesn't have a number pad, and Kyrin tiptoes down the corridor and says she can hear something behind the other door. The hallway seems clear though.</p><p>I stand by the locked door and ready a <strong>Wall of Force</strong> in case a hostile comes through. Fearghas steps into the corridor. Shalkoc makes an abysmal attempt at stealth and we all know where he is. Aviana accompanies Fearghas into the corridor to protect him but she is ready to charge at any murderbot that may appear. I ask Emilio to stay with us at the back.</p><p>Aviana is giving the Warforged head a look. She's never done an Investigation check and doesn't know how to roll but that's okay. It's a helmet-shaped head, and inside is a <strong>golden chip</strong>. Looks like an amulet to her, with very detailed engraving in an unknown language. Pretty! She grabs the golden thing and extracts it. Shalkoc is flying around just looking the place over.</p><p>Kyrin rolls 19 and 20 on Stealth for a total of 35, her boots don't know she is here. We all re-roll Stealth and Initiative while the DM despairs about the Clockwork Precision not working for re-rolls. Aviana opens the normal door just as a Warforged presses down on a big red button. The head rotates to look at her. Aviana gasps \"There is someone with no heart in this room! Kyrin… take it out.\" The rogue obliges and fires an arrow from her bow, but misses. She throws a <strong>Psychic Blade</strong> and hits; the dagger almost glances off, not doing as much damage as anticipated. They seem resistant to psychic damage…</p><p>Shalkoc is scouting and found something! A very big tube… ah he's looking down the barrel of a canon mounted on something. He creeps forward to take a closer look. Same size as the Juggernaut, made of bronze, pretty big <strong>canon</strong> mounted on its shoulder. Shalkoc hasn't been noticed so he uses his telepathy to communicate his findings to us and then continues. <s>Forward and back</s>.</p><p>\"If we ever play another campaign, Snar is playing a Champion Fighter, nothing else.\" - Karnack after the DM explained Shalkoc's movement speed 3 times, bless the green boy's heart.</p><p>Aviana casts <strong>Resistance</strong> on herself, walks in, grabs the Warforged, and tells Fearghas to \"start blasting\". He fires off his held <strong>Ray of Frost</strong> and Aviana gives the robit the good squeeze. The Harpy asks the Warforged what the button did. The robit beeps excitedly, so she squeezes him harder… and gets a surge transporting her (and the robit) to the <strong>Plane of Earth</strong> for one day. They both disappear and we all know where Aviana is: in her personal paradise, a plane of boulders just waiting to be lifted.</p><p>Plex spots a cannon but doesn't seem like the feeling is mutual. Plex grabs the cannon golem with a <strong>Vortex Warp</strong> and adds Gravity Well to chuck it into the oil pool 1000 feet below; it starts falling and then its boots fire up… they're Interceptor Rocket Straps! We might have a problem soon.</p><p>The door next to me opens to reveal another Juggernaut! It starts to swing so I block the door with <strong>Wall of Force</strong>. I shout a warning in the Psychic Whispers, which summons Fearghas to my side. The Juggernaut closes the door again. Fearghas finds out the red button notifies the central control core of danger to the factory. He takes out the tankard… and at the thought of Aviana left alone with so many boulders, he chugs down a <strong>Steeling Drink</strong>.</p><p>Emilio steps back and sees the cannon golem below, with Plex standing in the corner of shame like a guilty lime. Emilio holds <strong>Eldritch Blast</strong> for the golem when it flies up. I shuffle into the corridor and tell Fearghas and Kyrin about the Juggernaut, and the door I blocked. Fearghas advises me to hold the spell as long as I can. Kyrin goes to another door… and hears something on the other side tapping the code to unlock it! She disappears into the shadows and readies an attack.</p><p>The door unlocks and she stabs with the <strong>Shard of True Ice</strong>! Sneak Attack! Frosty. The Warforged uses Inflict Distress on Fearghas and he easily saves so the robit punches Kyrin instead. Double nat 1! It awkwardly steps back as Kyrin tilts her head saying \"Really?\" and makes an attack of opportunity. The robit retreats, leaving the door open.</p><p>Tiny Shalkoc continues flying around and finds a little window of reinforced glass. There is a door leading into that room. He thinks to us, a Warforged getting blasted with 4 <strong>rays of purple energy</strong>. Looks really painful… Emilio responds \"Delicious.\" The lightning dies down, the golem's eyes flash, and it stands and walks out. A door opens and a new golem gets rolled onto the table, and gets blasted in turn. Getting powered up? We aren't sure. Shalkoc rounds a corner and sees a warehouse full of Warforged, waiting to be loaded unto ships. That's a lot of guys…</p><p>Shalkoc somehow bypasses the realm effect on an <strong>Investigation</strong> roll. The DM is confused but figures it out quickly, and Shalkoc's pronouns are now tiny/smol. He can't figure out how long it takes to charge a Warforged. It's hard work being so small.</p><p>Aviana is surrounded by delightfully liftable rocks… and almost forgot she was still choking a Warforged. Before she can fully appreciate the beauty of this place, she is pulled back and teleported to <strong>Mechanus</strong> next to Fearghas! And the Warforged too, which materialises practically on top of the Dwarf. Aviana is in despair, where are all those boulders?! The forbidden lift is still out of her grasp… she blames the robit, it needs to die. She squeezes the construct which is frantically beeping, and demands to be taken back to paradise.</p><p>The golem Plex chucked down into the pit activates his rocket boots and dashes up. Plex tries a door up north… locked. The Warforged held by Aviana and tries to Inflict Distress but she is PEAK TRANQUILITY and apparently peak intellect and it has no effect. It tries to punch her, no effect either. The beeping increases and the robit points at her face, flames come out of its wrist… and it attacks with a <strong>Rocketfist</strong>! Aviana just tilts her head to the side and dodges but the rocket explodes on the wall behind her and Fearghas and Kyrin are also caught in the blast. Kyrin says \"haha, I don't care\" and takes no damage. Fearghas takes full damage, Aviana half, and the Warforged explodes.</p><p>Aviana despairs and asks Fearghas to fix him, she wanted to rip him apart! The Warforged by the door attacks Kyrin and hits! She resists Dazeglow and uses <strong>Uncanny Dodge</strong>, taking only minor damage. The robit realises trying to hit her isn't a great plan and tries to scare her away instead with Inflict Distress. Kyrin is not distressed. The Warforged kind of is distressed, and shoots its Rocketfist at Fearghas. <s>How dare</s>. Kyrin once more has sick dodges. Fearghas and Aviana take some explode-y damage, and so the Warforged uses a reaction to Recall Agony but Fearghas saves and takes no damage.</p><p>The robit closes the door.</p><p>I hear the door to the foundry (not the VTT) lock again. Fearghas opens the door and channels a <strong>Lightning Blade</strong> through his battleaxe and zaps the robit. Emilio is not keen on jumping off the platform so he just Dodges while the golem is flying up. I walk into the control room and fire off a Cold Burst at the Warforged, somehow not hitting Fearghas and Kyrin. Then a <strong>Sanctuary</strong> on myself. Kyrin then wishes to do the stabbings, and does so repeatedly before stepping away. The robit shoots Fearghas and he casts <strong>Shield</strong>.</p><p>The golem flies up and underneath the platform. Plex casts <strong>Tidal Wave</strong> and the golem fails the save and is knocked prone, so it begins to fall. The water sizzling and steaming off its body almost sounds like a tired sigh. Shalkoc spots a console with a blueish crystal, very regularly shaped, slotted in a socket. The door to the lightning room opens and the conveyor belt rolls, but nothing comes through. A golem walks to the blue crystal and pushes a button; a hole opens and the crystal is sucked down into the hole, probably through a pneumatic pipe. The charging station powers down.</p><p>Shalkoc flies to the vents and looks in. It is not the intake vent. We mentally hear him coughing but he dashes into the vents anyway.</p><p>Aviana drinks a Potion of Heroism and goes to grapple the Warforged by the door. She squeezes it and drags it into the control room behind her so she can walk through the door. There is a Warforged frantically typing a door code to escape… Cool story. <strong>Battering Ram</strong>. She rolls ass for damage but brings the grappled Warforged along as its beeping in panic.</p><p>Plex saunters over to the airship with the depowered Warforged on it. No steering system on the airship. \"Boring,\" he grumbles. \"How do I control them? Maybe I don't.\" Plex thinks for a moment, then casts <strong>Telekinesis</strong> to fling a depowered Warforged on the flying golem. The moment it leaves the ship, it powers up. Plex sneaks on board the airship and hides with a 37 on Stealth.</p><p>Aviana is getting punched and it's a crit! Everything triggers, she heals to full, recovers her Rage, and passes the INT save. The robits try punching again but miss, beeping excitedly. \"Common motherfucker do you speak it?!\" the Harpy shouts. They do not speak it but try Recall Agony. Nope. Inflict Distress? Still nope. The beeping becomes tortured, neck cables spark and tear as Aviana chokes the robit.</p><p>Fearghas walks into the room and witnesses two robits who have clearly spent too much time with Aviana. One of them is really beat up and won't hold much longer, so Fearghas goes with <strong>Magic Missile</strong>. One single, heroic cable still connects the cable to the rest of the body. Bonus action, Toll the Dead, and Fearghas makes it the Windows shutdown sound. Blue screen of death. Aviana angrily chucks the disconnected head at the wall next to Fearghas.</p><p>Emilio is not finding anything to kill and restlessly looks over the shutter gate and door. Meh. He jumps onto the assembly line and finds robot arms building a Warforged. Ah! <strong>Eldritch Blast</strong>. 2 hits 1 miss, and shit damage. The pebbleflinger curse… I feel ya. I move to keep an eye on the foundry door and Dodge in case of bullshit, not much I can do from here and keeping watch is a good thing to be doing at any given time really.</p><p>\"Plex, you want to roll 52d6?\" - the DM</p><p>Plex obliges and the Warforged he flung at the golem connects, both of them explode. Shalkoc pops out of the vents and finds himself inside the factory. He spots Emilio and does a little wave. The warlock waves back as the Warforged he hit is being repaired by the robot arms. Tiny Shalkoc tries to bite the Warforged but his teeth are equally tiny and the armour plating is a bit too thick. He angrily flies up.</p><p>DM: What is your plan of action right now?</p><p>Plex: I'm going to break into a window.</p><p>DM: Pardon…?</p><p>We assume the blue crystal is the power core we are looking for. So good news, the factory is not currently producing more Warforged. Bad news, there are a lot of them behind the shutter gate that are active and we don't want to piss these off. Further bad news, we have 9 minutes before my <strong>Wall of Force</strong> drops and the door to the foundry is no longer blocked.</p><p>Plex wants to teleport on the other side of the reinforced glass and jump down the pneumatic tube. Will he fit in the tube? Shalkoc rolls an <strong>Investigation</strong> check and nods enthusiastically. (He rolled snake eyes… two nat 1.) I ask Aviana to finish off the robit she is choking, we don't have time for this, I can't hold Wall of Force much longer. She squeezes it, gets a wild magic surge swapping the attribute used for 2 of her skills for a MONTH and she's suddenly Emilio-tier at Performance. However, wild magic is less wild here so the surge only lasts 24 hours.</p><p>The Warforged is still moving so she gives it another squeeze and clanker down. Fearghas goes to the desk covered in papers and rolls Investigation with a cheeky <strong>Guidance</strong>. He gets the access codes to open the doors and schematics of the factory: there is a direct pipeline to the central control core, which leads down from where the blue crystal was. It's pretty far down, and the papers give no indication on what is there. It's a large room, 150 feet across and 300 feet long. It does show connections going to other factories, so the control core can pull the power sources from facilities in case of emergency.</p><p>We have a short conversation on how to resurrect Plex in case he does something exceedingly stupid. I regret asking. Emilio is shooting at his Warforged while heartily grumbling about the realm effect. The dice are really hating him and he resorts to pulling the robit off the platform to hack at it with <strong>Winged Estoc</strong>. It does not go well. Two nat 20s go down the drain from the realm effect. I go on about Shalkoc's dice curse but… Emilio's is nothing to sneeze at, honestly. He eventually dismantles the unconscious prone robit. With great difficulty.</p><p>We move towards the last place we saw the power core, quickly, before my spell fades.</p><p>\"Hold on, I'm about to do wizard math.\" - Fearghas</p><p>Shalkoc opens the door to the warehouse full of Warforged, and his stealth is shite, and several of them stare at him. Ruh-roh. Fearghas finishes up his math and concludes Dimension Door isn't going to work.</p><p>We put on our thinking caps. I suggest Plex shrinks Aviana with Microscopic Proportions, she slides down the pneumatic tube, and then Fearghas teleports us to her using her tattoo as a beacon. <s>Fearghas is crashing out in panic</s>.</p><p>We roll another round of initiative and Aviana opens the door to the warehouse and ducks in. She casts Resistance on herself and the DM says \"that's a spell\" and we begin to panic. A Juggernaut reacts with Rapid Assessment and makes an attack in response?! It misses so Aviana can't Rage because she is Peak Tranquility (TM). She takes a point of Exhaustion to swap to <strong>Bear Spirit</strong>. \"Well booooyyyys who's first?\" She says.</p><p>Aviana fails a save and is frightened… no she isn't, <strong>Kara Stormwind</strong> is. Oh boy. Attacks miss her and the Harpy cries \"Please just hit me already!\" Kyrin sneaks her way into the warehouse and uses Shadow Strike to stab with the Shard of True Ice. Then she dashes back out. Tiny Shalkoc makes a run for it, I support this. I move forward but my legs are too short to get to the door. Welp, I'm already concentrating on a spell so it'll be just a Dodge for now. Plex <strong>Fey Steps</strong> into the air, as one does. Fearghas grumbles he wishes to be even more of an aoe monster and the DM despairs.</p><p>Fearghas casts an old reliable, <strong>Otiluke's Freezing Sphere</strong>. 8 saving throws please. All of the small ones fail. One of the Juggernauts fails. One of the Warforged pulls the lever and opens the shutter gate… and Emilio gets shot. Aviana uses her reaction for Guardian's Reflex and saves him from being knocked back into the thousand-foot drop. Emilio does a reaction attack with Winged Estoc but misses.</p><p>But… Aviana is pushed back and falls off the platform! Fearghas snaps a Feather Fall on her. She throws a rope like a lasso as she slow-falls.</p><p>\"Do you need a check for that? You're very good with ropes. You've been handling ropes for the entirety of the campaign.\" - the DM</p><p>The Warforged use Inflict Distress. \"Booooo get better material!\" Fearghas says. I barely save, phew. <s>I'm vulnerable to this sort of effect</s>. Emilio is shot again and knocked back, prompting a DEX save. He fails it but he has Feather Fall and he floats down next to Aviana. Emilio casts <strong>Void Torrent</strong> (spell slots are an abstract concept for him honestly), points the aoe straight up, hits Aviana in the bargain, and teleports back onto the platform. Bonus action, <strong>Void Form</strong> and then Phase Shift. His placement is… brave. But sometimes you have to take a risk, and Void boy has a plan.</p><p>The Clockwork Golem activates its Steam-Powered Rocket Boots and flies out onto the overhang. Oh. Oh no. Fearghas, Kyrin, and me are hit with <strong>Arcane Cannon: Frost</strong> and forced to roll a Strength save. I promptly fail it, use inspiration, fail it again. It was not to be. Fearghas and Kyrin fail it too and we are all hit with a little cold damage… and 2 levels of Exhaustion! Plex is trying so hard, but Borrowed Luck is against him. And against us all, really.</p><p>I pass the concentration save easily, but Karnack has to run away. We finish the Golem's turn real quick and it flies away next to Plex.</p><p>Next time we will definitely win!</p>"
         }
       ]
     },
