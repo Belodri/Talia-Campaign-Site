@@ -14,11 +14,14 @@ interface CardProps {
 export function Card({cssClass, title, headerInfos, content, navId, id}: CardProps): HTMLElement {
     return (
         <details id={id} class={"card" + (!isEmpty(cssClass) ? ` ${cssClass}` : "")}>
-            <summary id={navId}>
-                <h3 class="title card-title">{title}</h3>
+            <summary>
+                <h3 class="title card-title">
+                    {!isEmpty(navId) && <a class="header-anchor" href={`#${navId}`}></a>}
+                    {title}
+                </h3>
                 {!isEmpty(headerInfos) && <span class="card-info">{headerInfos}</span>}
             </summary>
-            <div class="content card-content">
+            <div class="content card-content" id={navId}>
                 {content}
             </div>
         </details>
