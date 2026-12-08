@@ -43,7 +43,7 @@ export function SettlementTab({ data, id }: SettlementTabProps): HTMLDivElement 
                     cssClass="effects-section"
                     title={`Current Effects (${data.currentEffects.length})`}
                     content={(<>
-                        {currentEffects.map(e => <EffectCard data={e} navId={createId([id, "buildings", e.id])} />)}
+                        {currentEffects.map(e => <EffectCard data={e} navId={createId([id, "effects", e.id])} />)}
                     </>)}
                 />
             </>)}
