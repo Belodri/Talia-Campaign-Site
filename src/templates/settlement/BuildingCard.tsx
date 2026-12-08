@@ -4,8 +4,12 @@ import { formatMutators, formatAttributeLabels } from "./formatters.mts";
 import { TitledList } from "../reusable/TitledList";
 import { Checkmark } from "../reusable/Icons";
 
+interface BuildingCardProps {
+    data: JsonSchema.SettlementBuildingData;
+    navId: string;
+}
 
-export function BuildingCard({ data }: { data: JsonSchema.SettlementBuildingData; }): HTMLElement {
+export function BuildingCard({ data, navId }: BuildingCardProps): HTMLElement {
     const mutatorLabels = formatMutators(data.effects);
     const requiresLabels = [
         formatAttributeLabels(data.requirements.attributes),
@@ -18,6 +22,7 @@ export function BuildingCard({ data }: { data: JsonSchema.SettlementBuildingData
     return (
         <Card
             cssClass="building-card"
+            navId={navId}
             title={data.name}
             headerInfos={(<>
                 {isBuilt && <span><Checkmark /></span>}

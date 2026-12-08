@@ -1,4 +1,5 @@
 import { compareAsc } from "../../utils/compare.mts";
+import { createId } from "../../utils/utils.mts";
 import { Section } from "../reusable/Section"
 import { Tab } from "../reusable/Tab"
 import { BuildingCard } from "./BuildingCard"
@@ -9,7 +10,7 @@ interface SettlementTabProps {
     id: string;
 }
 
-export function SettlementTab({data, id}: SettlementTabProps): HTMLDivElement {
+export function SettlementTab({ data, id }: SettlementTabProps): HTMLDivElement {
     const buildings = data.buildings.toSorted((a, b) => compareAsc(a.name, b.name));
     
     const currentEffects = data.currentEffects.toSorted((a, b) => 
@@ -30,17 +31,19 @@ export function SettlementTab({data, id}: SettlementTabProps): HTMLDivElement {
                     <AttributeContainer label="Capacity" value={`${data.capacity.available}/${data.capacity.max}`}/>
                 </div>
                 <Section
+                    navId={createId([id, "buildings"])}
                     cssClass="buildings-section"
                     title="Buildings"
                     content={(<>
-                        {buildings.map(b => <BuildingCard data={b} />)}
+                        {buildings.map(b => <BuildingCard data={b} navId={createId([id, "buildings", b.id])} />)}
                     </>)} 
                 />
                 <Section
+                    navId={createId([id, "effects"])}
                     cssClass="effects-section"
                     title={`Current Effects (${data.currentEffects.length})`}
                     content={(<>
-                        {currentEffects.map(e => <EffectCard data={e} />)}
+                        {currentEffects.map(e => <EffectCard data={e} navId={createId([id, "effects", e.id])} />)}
                     </>)}
                 />
             </>)}

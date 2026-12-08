@@ -1,17 +1,18 @@
 import { Raw } from "../../jsx/raw.mts";
-import { isEmpty } from "../../utils/utils.mts";
 import { Card } from "../reusable/Card";
 import { Backpack, Chest } from "../reusable/Icons";
 
 interface ItemCardProps {
     data: JsonSchema.ItemData;
+    navId: string;
 }
 
-export function ItemCard({ data }: ItemCardProps): HTMLElement {
+export function ItemCard({ data, navId }: ItemCardProps): HTMLElement {
     return (
         <Card
             cssClass="item-card"
             title={data.name}
+            navId={navId}
             headerInfos={(
                 <>
                     <span>

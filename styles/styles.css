@@ -14,6 +14,8 @@
     --footer-height: 2.5em;
     --card-width: 1000px;
     --journal-card-width: 840px;
+    
+    --header-anchor-symbol: "#";
 }
 
 *,
@@ -25,6 +27,7 @@
 html {
     /* Keep anchor targets clear of the sticky header. */
     scroll-padding-top: calc(var(--header-height) + 1rem);
+    scroll-behavior: smooth;
 }
 
 body {
@@ -61,10 +64,11 @@ header {
     flex-flow: row nowrap;
     align-items: center;
     gap: 1rem;
-    min-height: var(--header-height);
+    height: var(--header-height);
     padding-inline: 1%;
     background-color: var(--bg-header);
     margin-bottom: 1rem;
+    border-bottom: 1px solid black;
 
     #ingame-date-display {
         font-size: large;
@@ -120,15 +124,13 @@ nav {
 
 
 /* ---------- Collapsible content ---------- */
-/* Anchors can point at a <summary> inside a closed <details>; CSS can't set the
-   `open` attribute, so force the content to render while it contains the target. */
+/* Anchors target the content of a <details> element, so browsers that
+   support auto-expanding details set `open` themselves when navigating there.
+   No CSS fallback for browsers that don't: forcing the content visible while it
+   contains the :target would also stop the user from collapsing it again, and CSS
+   can't tell "never opened" apart from "closed by the user". */
 
 details {
-    &:has(:target)::details-content {
-        content-visibility: visible;
-        height: auto;
-    }
-
     > summary {
         cursor: pointer;
 
@@ -136,6 +138,32 @@ details {
             display: none;
         }
     }
+
+    
+}
+
+.header-anchor::before {
+    content: var(--header-anchor-symbol);
+}
+
+.header-anchor {
+    /* Out of flow, at its static position (where the title text starts), then shifted
+       fully left of it: it sits beside the title rather than over it, so clicks on the
+       title itself only toggle the <details>. Works for left-aligned and centred titles. */
+    position: absolute;
+    translate: -100% 0;
+    padding-inline-end: 0.3em;
+
+    user-select: none;
+    opacity: 0;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color .25s,opacity .25s;
+}
+
+summary:hover > .title > .header-anchor,
+.header-anchor:focus-visible {
+    opacity: 1;
 }
 
 
@@ -180,6 +208,10 @@ section {
             &:hover {
                 background-color: var(--contrast-primary);
             }
+        }
+
+        > .content[id] {
+            scroll-margin-top: 2.5em;
         }
     }
 }
@@ -233,10 +265,10 @@ section {
     }
 
     .card-content {
+        scroll-margin-top: 2em;
         display: flex;
         flex-direction: column;
         padding: 0 1em;
-
 
         width: auto;
         max-width: var(--card-width);
@@ -289,9 +321,15 @@ section {
     }
 }
 
+.actor-tab .card .description p:last-child {
+    margin-bottom: 0.5em;
+}
+
 /* ---------- Settlement ---------- */
 
 .settlement-attributes {
+    position: sticky;
+    top: var(--header-height);
     display: flex;
     flex-flow: row wrap;
     justify-content: space-evenly;
@@ -372,6 +410,8 @@ footer {
     font-size: 0.9em;
     color: #6f6f6f;
     background-color: var(--bg-header);
+
+    border-top: 1px solid black;
 
     p {
         margin: 0;

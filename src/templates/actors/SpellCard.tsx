@@ -3,13 +3,15 @@ import { Card } from "../reusable/Card";
 
 interface SpellCardProps {
     data: JsonSchema.SpellData;
+    navId: string;
 }
 
-export function SpellCard({ data }: SpellCardProps): HTMLElement {
+export function SpellCard({ data, navId }: SpellCardProps): HTMLElement {
     return (
         <Card
             cssClass="spell-card"
             title={data.name}
+            navId={navId}
             headerInfos={(
                 <>
                     <span>{data.spellLevel}</span>

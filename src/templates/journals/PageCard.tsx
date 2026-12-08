@@ -3,7 +3,7 @@ import { Card } from "../reusable/Card";
 
 interface PageCardProps {
     data: JsonSchema.JournalPage;
-    navId?: string;
+    navId: string;
 }
 
 export function PageCard({ data, navId }: PageCardProps): HTMLDivElement {

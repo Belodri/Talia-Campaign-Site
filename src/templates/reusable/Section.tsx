@@ -1,3 +1,5 @@
+import { isEmpty } from "../../utils/utils.mts";
+
 interface SectionProps {
     cssClass?: string;
     title: string;
@@ -12,10 +14,13 @@ export function Section({ cssClass, title, content, navId, id }: SectionProps): 
     return (
         <section class={cssClass} id={id}>
             <details>
-                <summary id={navId}>
-                    <h2 class="title section-title">{title}</h2>
+                <summary>
+                    <h2 class="title section-title">
+                        {!isEmpty(navId) && <a class="header-anchor" href={`#${navId}`}></a>}
+                        {title}
+                    </h2>
                 </summary>
-                <div class="content section-content">
+                <div class="content section-content" id={navId}>
                     {content}
                 </div>
             </details>

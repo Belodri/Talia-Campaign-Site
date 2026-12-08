@@ -1,4 +1,5 @@
 import { compareAsc, falseFirst, trueFirst } from "../../utils/compare.mts"
+import { createId } from "../../utils/utils.mts"
 import { Section } from "../reusable/Section"
 import { Tab } from "../reusable/Tab"
 import { FeatureCard } from "./FeatureCard"
@@ -36,20 +37,23 @@ export function ActorTab({ data, id }: ActorTabProps): HTMLDivElement {
                 <h1 class="actor-name-title">{data.name}</h1>
                 <Section
                     title="Features"
+                    navId={createId([id, "features"])}
                     content={(<>
-                        {features.map(f => (<FeatureCard data={f}/>))}
+                        {features.map(f => (<FeatureCard data={f} navId={createId([id, "features", f.name, f.id])} />))}
                     </>)}
                 />
                 <Section
                     title="Items"
+                    navId={createId([id, "items"])}
                     content={(<>
-                        {items.map(i => (<ItemCard data={i}/>))}
+                        {items.map(i => (<ItemCard data={i} navId={createId([id, "items", i.name, i.id])} />))}
                     </>)}
                 />
                 <Section
                     title="Spells"
+                    navId={createId([id, "spells"])}
                     content={(<>
-                        {spells.map(s => (<SpellCard data={s}/>))}
+                        {spells.map(s => (<SpellCard data={s} navId={createId([id, "spells", s.name, s.id])} />))}
                     </>)}
                 />
             </>)}

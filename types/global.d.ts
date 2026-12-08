@@ -23,7 +23,7 @@ declare global {
             header: { class?: string, id?: string };
             details: { class?: string, id?: string };
             summary: { class?: string, id?: string };
-            a: { href: string };
+            a: { class?: string, href: string };
             nav: {};
             body: {};
             main: {};
